@@ -49,7 +49,30 @@ ColorBench is a workbench for painters who mix their own colors. It does four jo
 
 Everything is stored on your computer in one folder. There is no account, no cloud and no network access.
 
-### 1.2 What it is not
+### 1.2 Who can use it
+
+* **Painters and artists in general**: keep track of the paints you own, try a mix before using paint, and find the
+  recipe for a color you have in mind.
+* **Art students and teachers**: learn color by doing. The mud check, the harmony schemes, the Munsell pages and the
+  grayscale comparison show why a mix behaves as it does.
+* **Illustrators**: carry a color from a screen sketch to real paint, starting from its hex code.
+* **Photographers**: measure the average color of a photo and find a paint mix for it, for example for a hand-painted
+  backdrop.
+* **Muralists, sign painters and decorative painters**: keep the recipe of every color, so another batch can be mixed
+  later in the same proportions.
+* **Set, scenery and prop painters**: collect the colors of one production in a project, with its notes.
+* **Miniature and model painters**: add your own paints to the Library and mix from them.
+* **Designers** (graphic, interior, textile print): pull a palette out of an image and see which paints come close, for
+  hand-painted samples and mood boards.
+* **Restorers and retouchers**: get a starting recipe for matching an existing color, to be confirmed by eye.
+* **Naturalists and nature journalers**: browse Robert Ridgway's 1912 color names, which he made for describing birds
+  and other living things.
+* **Anyone curious about color**: its names, its history and how paints combine.
+
+Screens and photos only approximate paint, so confirm any important match with a real mix (1.3). The mixing engine is
+licensed for non-commercial use only; see the [licence notes](README.md#licence) before using ColorBench for paid work.
+
+### 1.3 What it is not
 
 * It is a **simulation**. It predicts well, but real paint depends on the exact tube, the brand's pigment loading, how
   wet or dry it is, the surface and the light. Treat a predicted color as a very good starting point and confirm it with
@@ -58,7 +81,7 @@ Everything is stored on your computer in one folder. There is no account, no clo
   because the result would not be physically meaningful.
 * It is a single-user program. Two people should not share one library folder over a network.
 
-### 1.3 How this manual is written
+### 1.4 How this manual is written
 
 Names of buttons, pages and menu items are written exactly as they appear on screen, in **bold**. Colors are written as
 hex codes such as `#A3512F`. A color's identity in the Library is its **number** in the form `brand-sequence`, for
