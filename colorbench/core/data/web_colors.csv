@@ -1,0 +1,144 @@
+group,name,hex
+Pink,Medium Violet Red,#C71585
+Pink,Deep Pink,#FF1493
+Pink,Pale Violet Red,#DB7093
+Pink,Hot Pink,#FF69B4
+Pink,Light Pink,#FFB6C1
+Pink,Pink,#FFC0CB
+Red,Dark Red,#8B0000
+Red,Red,#FF0000
+Red,Fire Brick,#B22222
+Red,Crimson,#DC143C
+Red,Indian Red,#CD5C5C
+Red,Light Coral,#F08080
+Red,Salmon,#FA8072
+Red,Dark Salmon,#E9967A
+Red,Light Salmon,#FFA07A
+Orange,Orange Red,#FF4500
+Orange,Tomato,#FF6347
+Orange,Dark Orange,#FF8C00
+Orange,Coral,#FF7F50
+Orange,Orange,#FFA500
+Yellow,Dark Khaki,#BDB76B
+Yellow,Gold,#FFD700
+Yellow,Khaki,#F0E68C
+Yellow,Peach Puff,#FFDAB9
+Yellow,Yellow,#FFFF00
+Yellow,Pale Goldenrod,#EEE8AA
+Yellow,Moccasin,#FFE4B5
+Yellow,Papaya Whip,#FFEFD5
+Yellow,Light Goldenrod Yellow,#FAFAD2
+Yellow,Lemon Chiffon,#FFFACD
+Yellow,Light Yellow,#FFFFE0
+Brown,Maroon,#800000
+Brown,Brown,#A52A2A
+Brown,Saddle Brown,#8B4513
+Brown,Sienna,#A0522D
+Brown,Chocolate,#D2691E
+Brown,Dark Goldenrod,#B8860B
+Brown,Peru,#CD853F
+Brown,Rosy Brown,#BC8F8F
+Brown,Goldenrod,#DAA520
+Brown,Sandy Brown,#F4A460
+Brown,Tan,#D2B48C
+Brown,Burly Wood,#DEB887
+Brown,Wheat,#F5DEB3
+Brown,Navajo White,#FFDEAD
+Brown,Bisque,#FFE4C4
+Brown,Blanched Almond,#FFEBCD
+Brown,Cornsilk,#FFF8DC
+Brown,Maroon (X11),#B03060
+Purple,Indigo,#4B0082
+Purple,Purple,#800080
+Purple,Dark Magenta,#8B008B
+Purple,Dark Violet,#9400D3
+Purple,Dark Slate Blue,#483D8B
+Purple,Blue Violet,#8A2BE2
+Purple,Dark Orchid,#9932CC
+Purple,Fuchsia / Magenta,#FF00FF
+Purple,Slate Blue,#6A5ACD
+Purple,Medium Slate Blue,#7B68EE
+Purple,Medium Orchid,#BA55D3
+Purple,Medium Purple,#9370DB
+Purple,Orchid,#DA70D6
+Purple,Violet,#EE82EE
+Purple,Plum,#DDA0DD
+Purple,Thistle,#D8BFD8
+Purple,Lavender,#E6E6FA
+Purple,Rebecca Purple,#663399
+Purple,Purple (X11),#A020F0
+Blue,Midnight Blue,#191970
+Blue,Navy,#000080
+Blue,Dark Blue,#00008B
+Blue,Medium Blue,#0000CD
+Blue,Blue,#0000FF
+Blue,Royal Blue,#4169E1
+Blue,Steel Blue,#4682B4
+Blue,Dodger Blue,#1E90FF
+Blue,Deep Sky Blue,#00BFFF
+Blue,Cornflower Blue,#6495ED
+Blue,Sky Blue,#87CEEB
+Blue,Light Sky Blue,#87CEFA
+Blue,Light Steel Blue,#B0C4DE
+Blue,Light Blue,#ADD8E6
+Blue,Powder Blue,#B0E0E6
+Cyan,Teal,#008080
+Cyan,Dark Cyan,#008B8B
+Cyan,Light Sea Green,#20B2AA
+Cyan,Cadet Blue,#5F9EA0
+Cyan,Dark Turquoise,#00CED1
+Cyan,Medium Turquoise,#48D1CC
+Cyan,Turquoise,#40E0D0
+Cyan,Aqua / Cyan,#00FFFF
+Cyan,Aquamarine,#7FFFD4
+Cyan,Pale Turquoise,#AFEEEE
+Cyan,Light Cyan,#E0FFFF
+Green,Dark Green,#006400
+Green,Green,#008000
+Green,Dark Olive Green,#556B2F
+Green,Forest Green,#228B22
+Green,Sea Green,#2E8B57
+Green,Olive,#808000
+Green,Olive Drab,#6B8E23
+Green,Medium Sea Green,#3CB371
+Green,Lime Green,#32CD32
+Green,Lime,#00FF00
+Green,Spring Green,#00FF7F
+Green,Medium Spring Green,#00FA9A
+Green,Dark Sea Green,#8FBC8F
+Green,Medium Aquamarine,#66CDAA
+Green,Yellow Green,#9ACD32
+Green,Lawn Green,#7CFC00
+Green,Chartreuse,#7FFF00
+Green,Light Green,#90EE90
+Green,Green Yellow,#ADFF2F
+Green,Pale Green,#98FB98
+Green,Green (X11),#00FF00
+White,Misty Rose,#FFE4E1
+White,Antique White,#FAEBD7
+White,Linen,#FAF0E6
+White,Beige,#F5F5DC
+White,White Smoke,#F5F5F5
+White,Lavender Blush,#FFF0F5
+White,Old Lace,#FDF5E6
+White,Alice Blue,#F0F8FF
+White,Sea Shell,#FFF5EE
+White,Ghost White,#F8F8FF
+White,Honeydew,#F0FFF0
+White,Floral White,#FFFAF0
+White,Azure,#F0FFFF
+White,Mint Cream,#F5FFFA
+White,Snow,#FFFAFA
+White,Ivory,#FFFFF0
+White,White,#FFFFFF
+Gray and black,Black,#000000
+Gray and black,Dark Slate Gray,#2F4F4F
+Gray and black,Dim Gray,#696969
+Gray and black,Slate Gray,#708090
+Gray and black,Gray,#808080
+Gray and black,Light Slate Gray,#778899
+Gray and black,Dark Gray,#A9A9A9
+Gray and black,Silver,#C0C0C0
+Gray and black,Light Gray,#D3D3D3
+Gray and black,Gainsboro,#DCDCDC
+Gray and black,Gray (X11),#BEBEBE

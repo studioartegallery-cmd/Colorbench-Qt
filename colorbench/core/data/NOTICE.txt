@@ -1,0 +1,5 @@
+ridgway.csv: from the npm package "color-standards-and-color-nomenclature" 1.1.0 by davo and collaborators
+(https://github.com/davo/Color-Standards-and-Color-Nomenclature), declared MIT in its package.json. It digitizes
+Robert Ridgway, "Color Standards and Color Nomenclature", Washington, 1912 (public domain in the USA).
+
+web_colors.csv: the named colors of CSS Color Module Level 4, and four X11 values.

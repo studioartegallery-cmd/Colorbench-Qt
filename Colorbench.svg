@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="Colorbench.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="3.3015011"
+     inkscape:cx="334.09045"
+     inkscape:cy="491.44312"
+     inkscape:window-width="3840"
+     inkscape:window-height="2071"
+     inkscape:window-x="3831"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="swatch6"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#a5c4d9;stop-opacity:0.22745098;"
+         offset="0"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="swatch2">
+      <stop
+         style="stop-color:#a5c4d9;stop-opacity:1;"
+         offset="0"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#swatch2"
+       id="linearGradient3"
+       gradientUnits="userSpaceOnUse"
+       x1="75.174864"
+       y1="88.806597"
+       x2="110.44112"
+       y2="88.806597" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#swatch6"
+       id="linearGradient6"
+       x1="75.174864"
+       y1="88.806597"
+       x2="110.44112"
+       y2="88.806597"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:50.8px;font-family:'Tenor Sans';-inkscape-font-specification:'Tenor Sans';writing-mode:lr-tb;direction:ltr;opacity:1;mix-blend-mode:normal;fill:#a5c4d9;fill-opacity:1;stroke:#000000;stroke-width:0.265;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       x="72.767403"
+       y="106.58662"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         x="72.767403"
+         y="106.58662"
+         style="font-size:50.8px;fill:#a5c4d9;fill-opacity:1;stroke:#000000;stroke-width:0.265;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1">C</tspan></text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Layer 2">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:39.6609px;font-family:'Tenor Sans';-inkscape-font-specification:'Tenor Sans';writing-mode:lr-tb;direction:ltr;opacity:1;fill:#a5c4d9;stroke:#000000;stroke-width:0.297;fill-opacity:1;stroke-dasharray:none"
+       x="71.852913"
+       y="113.14153"
+       id="text2"
+       transform="scale(1.1205958,0.89238242)"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         style="font-size:39.6609px;stroke-width:0.297;fill:#a5c4d9;fill-opacity:1;stroke-dasharray:none"
+         x="71.852913"
+         y="113.14153">B</tspan></text>
+  </g>
+</svg>

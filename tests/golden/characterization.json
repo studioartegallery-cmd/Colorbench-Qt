@@ -1,0 +1,1962 @@
+{
+ "calibration": {
+  "apply_calibration": {
+   "#000000": "#000000",
+   "#0000FF": "#0000FF",
+   "#808080": "#807E7D",
+   "#FF0000": "#FE0000",
+   "#FFD300": "#FFD300",
+   "#FFFFFF": "#FFFAF8"
+  },
+  "offset_inactive_before": {
+   "active": false,
+   "count": 0,
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rejected": 0,
+   "samples": []
+  },
+  "offset_with_six": {
+   "active": true,
+   "count": 6,
+   "offset": [
+    2.0,
+    -1.6565,
+    -2.9071
+   ],
+   "rejected": 0,
+   "samples": [
+    [
+     [
+      95.9675,
+      -1.1926,
+      1.2085
+     ],
+     [
+      -2.0158,
+      1.664,
+      2.7697
+     ]
+    ],
+    [
+     [
+      62.0936,
+      14.2633,
+      44.5514
+     ],
+     [
+      -1.9349,
+      1.3339,
+      3.0912
+     ]
+    ],
+    [
+     [
+      57.9659,
+      16.5187,
+      40.0111
+     ],
+     [
+      -1.9505,
+      1.3253,
+      3.2612
+     ]
+    ],
+    [
+     [
+      35.4273,
+      -22.7865,
+      -0.1889
+     ],
+     [
+      -2.1465,
+      1.8318,
+      2.5354
+     ]
+    ],
+    [
+     [
+      32.0121,
+      18.1696,
+      8.3432
+     ],
+     [
+      -2.0113,
+      1.6489,
+      2.9789
+     ]
+    ],
+    [
+     [
+      55.9273,
+      55.0052,
+      52.2192
+     ],
+     [
+      -1.9887,
+      1.6696,
+      2.8353
+     ]
+    ]
+   ]
+  }
+ },
+ "color_conversion": {
+  "#000000": {
+   "family": "blacks",
+   "lab": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lab_roundtrip_hex": "#000000",
+   "lch": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "#0000FF": {
+   "family": "blues",
+   "lab": [
+    32.297,
+    79.1875,
+    -107.8602
+   ],
+   "lab_roundtrip_hex": "#0000FF",
+   "lch": [
+    32.297,
+    133.8076,
+    306.2849
+   ]
+  },
+  "#00FF00": {
+   "family": "greens",
+   "lab": [
+    87.7347,
+    -86.1827,
+    83.1793
+   ],
+   "lab_roundtrip_hex": "#00FF00",
+   "lch": [
+    87.7347,
+    119.7759,
+    136.016
+   ]
+  },
+  "#00FFFF": {
+   "family": "blues",
+   "lab": [
+    91.1132,
+    -48.0875,
+    -14.1312
+   ],
+   "lab_roundtrip_hex": "#00FFFF",
+   "lch": [
+    91.1132,
+    50.1209,
+    196.3762
+   ]
+  },
+  "#0A0A0A": {
+   "family": "blacks",
+   "lab": [
+    2.7417,
+    -0.0,
+    0.0
+   ],
+   "lab_roundtrip_hex": "#0A0A0A",
+   "lch": [
+    2.7417,
+    0.0,
+    158.1986
+   ]
+  },
+  "#1C1C1C": {
+   "family": "blacks",
+   "lab": [
+    10.2682,
+    -0.0,
+    0.0
+   ],
+   "lab_roundtrip_hex": "#1C1C1C",
+   "lch": [
+    10.2682,
+    0.0,
+    158.1986
+   ]
+  },
+  "#2E8B57": {
+   "family": "greens",
+   "lab": [
+    51.5339,
+    -39.7153,
+    20.0522
+   ],
+   "lab_roundtrip_hex": "#2E8B57",
+   "lch": [
+    51.5339,
+    44.4904,
+    153.2109
+   ]
+  },
+  "#4B0082": {
+   "family": "violets",
+   "lab": [
+    20.4694,
+    51.6856,
+    -53.3126
+   ],
+   "lab_roundtrip_hex": "#4B0082",
+   "lch": [
+    20.4694,
+    74.2539,
+    314.1122
+   ]
+  },
+  "#79B5D4": {
+   "family": "blues",
+   "lab": [
+    70.7768,
+    -11.3107,
+    -21.7092
+   ],
+   "lab_roundtrip_hex": "#79B5D4",
+   "lch": [
+    70.7768,
+    24.479,
+    242.4801
+   ]
+  },
+  "#7B68EE": {
+   "family": "blues",
+   "lab": [
+    52.156,
+    41.0684,
+    -65.3962
+   ],
+   "lab_roundtrip_hex": "#7B68EE",
+   "lch": [
+    52.156,
+    77.2222,
+    302.1286
+   ]
+  },
+  "#808080": {
+   "family": "greys",
+   "lab": [
+    53.585,
+    -0.0,
+    0.0
+   ],
+   "lab_roundtrip_hex": "#808080",
+   "lch": [
+    53.585,
+    0.0,
+    158.1986
+   ]
+  },
+  "#8B4513": {
+   "family": "oranges",
+   "lab": [
+    37.4698,
+    26.4426,
+    40.9838
+   ],
+   "lab_roundtrip_hex": "#8B4513",
+   "lch": [
+    37.4698,
+    48.7738,
+    57.1701
+   ]
+  },
+  "#A52A2A": {
+   "family": "reds",
+   "lab": [
+    37.5265,
+    49.6903,
+    30.5432
+   ],
+   "lab_roundtrip_hex": "#A52A2A",
+   "lch": [
+    37.5265,
+    58.3268,
+    31.5778
+   ]
+  },
+  "#C0392B": {
+   "family": "reds",
+   "lab": [
+    44.6753,
+    52.9105,
+    39.2394
+   ],
+   "lab_roundtrip_hex": "#C0392B",
+   "lch": [
+    44.6753,
+    65.873,
+    36.5613
+   ]
+  },
+  "#D2B48C": {
+   "family": "oranges",
+   "lab": [
+    74.9757,
+    5.0213,
+    24.4281
+   ],
+   "lab_roundtrip_hex": "#D2B48C",
+   "lch": [
+    74.9757,
+    24.9389,
+    78.3845
+   ]
+  },
+  "#E6C229": {
+   "family": "yellows",
+   "lab": [
+    79.3683,
+    -1.2732,
+    73.991
+   ],
+   "lab_roundtrip_hex": "#E6C229",
+   "lch": [
+    79.3683,
+    74.002,
+    90.9858
+   ]
+  },
+  "#F5DEB3": {
+   "family": "oranges",
+   "lab": [
+    89.3516,
+    1.5115,
+    24.0079
+   ],
+   "lab_roundtrip_hex": "#F5DEB3",
+   "lch": [
+    89.3516,
+    24.0554,
+    86.3974
+   ]
+  },
+  "#FAFAFA": {
+   "family": "whites",
+   "lab": [
+    98.272,
+    -0.0,
+    0.0
+   ],
+   "lab_roundtrip_hex": "#FAFAFA",
+   "lch": [
+    98.272,
+    0.0,
+    158.1986
+   ]
+  },
+  "#FF0000": {
+   "family": "reds",
+   "lab": [
+    53.2408,
+    80.0925,
+    67.2032
+   ],
+   "lab_roundtrip_hex": "#FF0000",
+   "lch": [
+    53.2408,
+    104.5518,
+    39.999
+   ]
+  },
+  "#FF00FF": {
+   "family": "violets",
+   "lab": [
+    60.3242,
+    98.2343,
+    -60.8249
+   ],
+   "lab_roundtrip_hex": "#FF00FF",
+   "lch": [
+    60.3242,
+    115.5407,
+    328.235
+   ]
+  },
+  "#FFD300": {
+   "family": "yellows",
+   "lab": [
+    85.9327,
+    0.1053,
+    86.4296
+   ],
+   "lab_roundtrip_hex": "#FFD300",
+   "lch": [
+    85.9327,
+    86.4297,
+    89.9302
+   ]
+  },
+  "#FFF200": {
+   "family": "yellows",
+   "lab": [
+    93.7828,
+    -15.3168,
+    92.0342
+   ],
+   "lab_roundtrip_hex": "#FFF200",
+   "lch": [
+    93.7828,
+    93.3001,
+    99.4488
+   ]
+  },
+  "#FFFF00": {
+   "family": "yellows",
+   "lab": [
+    97.1393,
+    -21.5537,
+    94.478
+   ],
+   "lab_roundtrip_hex": "#FFFF00",
+   "lch": [
+    97.1393,
+    96.9054,
+    102.8512
+   ]
+  },
+  "#FFFFFF": {
+   "family": "whites",
+   "lab": [
+    100.0,
+    -0.0,
+    0.0
+   ],
+   "lab_roundtrip_hex": "#FFFFFF",
+   "lch": [
+    100.0,
+    0.0,
+    158.1986
+   ]
+  }
+ },
+ "compute_mix": [
+  [
+   [
+    [
+     "#FFFFFF",
+     50
+    ],
+    [
+     "#0000FF",
+     50
+    ]
+   ],
+   "#5F7DFF"
+  ],
+  [
+   [
+    [
+     "#FFFF00",
+     50
+    ],
+    [
+     "#0000FF",
+     50
+    ]
+   ],
+   "#4E9664"
+  ],
+  [
+   [
+    [
+     "#FF0000",
+     30
+    ],
+    [
+     "#FFFF00",
+     30
+    ],
+    [
+     "#0000FF",
+     40
+    ]
+   ],
+   "#804D53"
+  ],
+  [
+   [
+    [
+     "#FF0000",
+     7
+    ],
+    [
+     "#00FF00",
+     3
+    ]
+   ],
+   "#BF4305"
+  ],
+  [
+   [
+    [
+     "#123456",
+     100
+    ]
+   ],
+   "#123456"
+  ],
+  [
+   [
+    [
+     "#FFFFFF",
+     90
+    ],
+    [
+     "#000000",
+     10
+    ]
+   ],
+   "#E2E1E4"
+  ],
+  [
+   "mix_hex_precedence",
+   "#FF0000"
+  ]
+ ],
+ "database_layout": {
+  "colors_by_brand_medium": [
+   [
+    "Daniel Smith",
+    "Watercolor",
+    24
+   ],
+   [
+    "Golden Fluid Acrylics",
+    "Acrylic",
+    70
+   ],
+   [
+    "Golden Heavy Body",
+    "(none)",
+    128
+   ],
+   [
+    "Golden High Flow",
+    "Acrylic",
+    66
+   ],
+   [
+    "Golden OPEN",
+    "Acrylic",
+    77
+   ],
+   [
+    "Golden SoFlat Matte",
+    "Acrylic",
+    54
+   ],
+   [
+    "Liquitex Acrylic Ink",
+    "Acrylic",
+    55
+   ],
+   [
+    "Liquitex Basics Acrylic",
+    "Acrylic",
+    72
+   ],
+   [
+    "Liquitex Basics Acrylic Fluid",
+    "Acrylic",
+    48
+   ],
+   [
+    "Liquitex Heavy Body",
+    "Acrylic",
+    116
+   ],
+   [
+    "Liquitex Soft Body",
+    "Acrylic",
+    99
+   ],
+   [
+    "Winsor & Newton Winton Oil",
+    "Oil",
+    55
+   ]
+  ],
+  "tables": {
+   "activity_log": {
+    "columns": [
+     [
+      "id",
+      "INTEGER",
+      1
+     ],
+     [
+      "event_type",
+      "TEXT",
+      0
+     ],
+     [
+      "label",
+      "TEXT",
+      0
+     ],
+     [
+      "created_at",
+      "TEXT",
+      0
+     ]
+    ],
+    "rows": 0
+   },
+   "brands": {
+    "columns": [
+     [
+      "name",
+      "TEXT",
+      1
+     ],
+     [
+      "sort_order",
+      "INTEGER",
+      0
+     ]
+    ],
+    "rows": 12
+   },
+   "card_exports": {
+    "columns": [
+     [
+      "color_number",
+      "TEXT",
+      1
+     ],
+     [
+      "revision",
+      "INTEGER",
+      0
+     ],
+     [
+      "name_snapshot",
+      "TEXT",
+      0
+     ],
+     [
+      "hex_snapshot",
+      "TEXT",
+      0
+     ],
+     [
+      "ingredients_snapshot",
+      "TEXT",
+      0
+     ],
+     [
+      "verification_state_snapshot",
+      "TEXT",
+      0
+     ],
+     [
+      "measured_hex_snapshot",
+      "TEXT",
+      0
+     ],
+     [
+      "filename",
+      "TEXT",
+      0
+     ],
+     [
+      "exported_at",
+      "TEXT",
+      0
+     ]
+    ],
+    "rows": 0
+   },
+   "colors": {
+    "columns": [
+     [
+      "number",
+      "TEXT",
+      1
+     ],
+     [
+      "name",
+      "TEXT",
+      0
+     ],
+     [
+      "brand",
+      "TEXT",
+      0
+     ],
+     [
+      "family",
+      "TEXT",
+      0
+     ],
+     [
+      "hex_value",
+      "TEXT",
+      0
+     ],
+     [
+      "opacity",
+      "TEXT",
+      0
+     ],
+     [
+      "lightfastness",
+      "TEXT",
+      0
+     ],
+     [
+      "tinting_strength",
+      "REAL",
+      0
+     ],
+     [
+      "undertone",
+      "TEXT",
+      0
+     ],
+     [
+      "pigment_code",
+      "TEXT",
+      0
+     ],
+     [
+      "item_number",
+      "TEXT",
+      0
+     ],
+     [
+      "series",
+      "INTEGER",
+      0
+     ],
+     [
+      "munsell",
+      "TEXT",
+      0
+     ],
+     [
+      "gloss",
+      "REAL",
+      0
+     ],
+     [
+      "viscosity",
+      "TEXT",
+      0
+     ],
+     [
+      "is_basic",
+      "INTEGER",
+      0
+     ],
+     [
+      "created_at",
+      "TEXT",
+      0
+     ],
+     [
+      "electronic_hex",
+      "TEXT",
+      0
+     ],
+     [
+      "electronic_lab_l",
+      "REAL",
+      0
+     ],
+     [
+      "electronic_lab_a",
+      "REAL",
+      0
+     ],
+     [
+      "electronic_lab_b",
+      "REAL",
+      0
+     ],
+     [
+      "electronic_munsell",
+      "TEXT",
+      0
+     ],
+     [
+      "measured_hex",
+      "TEXT",
+      0
+     ],
+     [
+      "measured_lab_l",
+      "REAL",
+      0
+     ],
+     [
+      "measured_lab_a",
+      "REAL",
+      0
+     ],
+     [
+      "measured_lab_b",
+      "REAL",
+      0
+     ],
+     [
+      "measured_munsell",
+      "TEXT",
+      0
+     ],
+     [
+      "calibration_photo_filename",
+      "TEXT",
+      0
+     ],
+     [
+      "verified_at",
+      "TEXT",
+      0
+     ],
+     [
+      "medium",
+      "TEXT",
+      0
+     ],
+     [
+      "mix_brand_context",
+      "TEXT",
+      0
+     ],
+     [
+      "is_custom_mix",
+      "INTEGER",
+      0
+     ],
+     [
+      "is_extracted",
+      "INTEGER",
+      0
+     ],
+     [
+      "in_brand_library",
+      "INTEGER",
+      0
+     ],
+     [
+      "lab_l",
+      "REAL",
+      0
+     ],
+     [
+      "lab_a",
+      "REAL",
+      0
+     ],
+     [
+      "lab_b",
+      "REAL",
+      0
+     ],
+     [
+      "staining",
+      "TEXT",
+      0
+     ],
+     [
+      "granulation",
+      "TEXT",
+      0
+     ]
+    ],
+    "rows": 864
+   },
+   "extraction_swatches": {
+    "columns": [
+     [
+      "id",
+      "INTEGER",
+      1
+     ],
+     [
+      "project_id",
+      "INTEGER",
+      0
+     ],
+     [
+      "swatch_number",
+      "INTEGER",
+      0
+     ],
+     [
+      "lab_l",
+      "REAL",
+      0
+     ],
+     [
+      "lab_a",
+      "REAL",
+      0
+     ],
+     [
+      "lab_b",
+      "REAL",
+      0
+     ],
+     [
+      "hex_value",
+      "TEXT",
+      0
+     ],
+     [
+      "family",
+      "TEXT",
+      0
+     ],
+     [
+      "coverage_pct",
+      "REAL",
+      0
+     ],
+     [
+      "nearest_json",
+      "TEXT",
+      0
+     ],
+     [
+      "recipe_json",
+      "TEXT",
+      0
+     ],
+     [
+      "added_to_library",
+      "INTEGER",
+      0
+     ],
+     [
+      "library_color_number",
+      "INTEGER",
+      0
+     ],
+     [
+      "created_at",
+      "TEXT",
+      0
+     ]
+    ],
+    "rows": 0
+   },
+   "families": {
+    "columns": [
+     [
+      "name",
+      "TEXT",
+      1
+     ]
+    ],
+    "rows": 10
+   },
+   "mediums": {
+    "columns": [
+     [
+      "name",
+      "TEXT",
+      1
+     ]
+    ],
+    "rows": 3
+   },
+   "presets": {
+    "columns": [
+     [
+      "id",
+      "INTEGER",
+      1
+     ],
+     [
+      "name",
+      "TEXT",
+      0
+     ],
+     [
+      "slot1_num",
+      "INTEGER",
+      0
+     ],
+     [
+      "slot1_pct",
+      "REAL",
+      0
+     ],
+     [
+      "slot2_num",
+      "INTEGER",
+      0
+     ],
+     [
+      "slot2_pct",
+      "REAL",
+      0
+     ],
+     [
+      "slot3_num",
+      "INTEGER",
+      0
+     ],
+     [
+      "slot3_pct",
+      "REAL",
+      0
+     ],
+     [
+      "slot4_num",
+      "INTEGER",
+      0
+     ],
+     [
+      "slot4_pct",
+      "REAL",
+      0
+     ],
+     [
+      "slot5_num",
+      "INTEGER",
+      0
+     ],
+     [
+      "slot5_pct",
+      "REAL",
+      0
+     ]
+    ],
+    "rows": 5
+   },
+   "project_colors": {
+    "columns": [
+     [
+      "project_id",
+      "INTEGER",
+      1
+     ],
+     [
+      "color_number",
+      "INTEGER",
+      2
+     ],
+     [
+      "added_at",
+      "TEXT",
+      0
+     ]
+    ],
+    "rows": 0
+   },
+   "projects": {
+    "columns": [
+     [
+      "id",
+      "INTEGER",
+      1
+     ],
+     [
+      "name",
+      "TEXT",
+      0
+     ],
+     [
+      "brand",
+      "TEXT",
+      0
+     ],
+     [
+      "created_at",
+      "TEXT",
+      0
+     ],
+     [
+      "notes",
+      "TEXT",
+      0
+     ],
+     [
+      "extraction_source_image",
+      "TEXT",
+      0
+     ]
+    ],
+    "rows": 0
+   },
+   "recipes": {
+    "columns": [
+     [
+      "id",
+      "INTEGER",
+      1
+     ],
+     [
+      "color_number",
+      "INTEGER",
+      0
+     ],
+     [
+      "created_at",
+      "TEXT",
+      0
+     ],
+     [
+      "ingredients_json",
+      "TEXT",
+      0
+     ],
+     [
+      "verification_state",
+      "TEXT",
+      0
+     ],
+     [
+      "photo_filename",
+      "TEXT",
+      0
+     ],
+     [
+      "measured_hex",
+      "TEXT",
+      0
+     ],
+     [
+      "verified_at",
+      "TEXT",
+      0
+     ],
+     [
+      "original_photo_filename",
+      "TEXT",
+      0
+     ],
+     [
+      "photo_only",
+      "INTEGER",
+      0
+     ],
+     [
+      "achieved_hex",
+      "TEXT",
+      0
+     ],
+     [
+      "delta_e",
+      "REAL",
+      0
+     ],
+     [
+      "target_hex",
+      "TEXT",
+      0
+     ],
+     [
+      "physical_mix",
+      "INTEGER",
+      0
+     ]
+    ],
+    "rows": 0
+   },
+   "screens": {
+    "columns": [
+     [
+      "id",
+      "INTEGER",
+      1
+     ],
+     [
+      "name",
+      "TEXT",
+      0
+     ],
+     [
+      "model",
+      "TEXT",
+      0
+     ],
+     [
+      "gamut_mode",
+      "TEXT",
+      0
+     ],
+     [
+      "is_active",
+      "INTEGER",
+      0
+     ]
+    ],
+    "rows": 0
+   },
+   "settings": {
+    "columns": [
+     [
+      "id",
+      "INTEGER",
+      1
+     ],
+     [
+      "username",
+      "TEXT",
+      0
+     ],
+     [
+      "slot1_pct",
+      "REAL",
+      0
+     ],
+     [
+      "slot2_pct",
+      "REAL",
+      0
+     ],
+     [
+      "slot3_pct",
+      "REAL",
+      0
+     ],
+     [
+      "slot4_pct",
+      "REAL",
+      0
+     ],
+     [
+      "slot5_pct",
+      "REAL",
+      0
+     ],
+     [
+      "max_basic_colors",
+      "INTEGER",
+      0
+     ],
+     [
+      "prediction_pool",
+      "TEXT",
+      0
+     ],
+     [
+      "active_medium",
+      "TEXT",
+      0
+     ],
+     [
+      "active_brand",
+      "TEXT",
+      0
+     ],
+     [
+      "active_project_id",
+      "INTEGER",
+      0
+     ],
+     [
+      "compare_slot_1",
+      "INTEGER",
+      0
+     ],
+     [
+      "compare_slot_2",
+      "INTEGER",
+      0
+     ],
+     [
+      "sidebar_collapsed",
+      "INTEGER",
+      0
+     ],
+     [
+      "theme",
+      "TEXT",
+      0
+     ],
+     [
+      "welcome_at_launch",
+      "INTEGER",
+      0
+     ],
+     [
+      "last_launch_at",
+      "TEXT",
+      0
+     ],
+     [
+      "admin_enabled",
+      "INTEGER",
+      0
+     ],
+     [
+      "admin_warning_dismissed",
+      "INTEGER",
+      0
+     ],
+     [
+      "ignore_custom_colors",
+      "INTEGER",
+      0
+     ]
+    ],
+    "rows": 1
+   },
+   "shades_exports": {
+    "columns": [
+     [
+      "id",
+      "INTEGER",
+      1
+     ],
+     [
+      "start_number",
+      "INTEGER",
+      0
+     ],
+     [
+      "start_name",
+      "TEXT",
+      0
+     ],
+     [
+      "end_number",
+      "INTEGER",
+      0
+     ],
+     [
+      "end_name",
+      "TEXT",
+      0
+     ],
+     [
+      "steps_count",
+      "INTEGER",
+      0
+     ],
+     [
+      "png_filename",
+      "TEXT",
+      0
+     ],
+     [
+      "pdf_filename",
+      "TEXT",
+      0
+     ],
+     [
+      "created_at",
+      "TEXT",
+      0
+     ],
+     [
+      "project_id",
+      "INTEGER",
+      0
+     ]
+    ],
+    "rows": 0
+   }
+  }
+ },
+ "delta_e": [
+  [
+   "#FFFFFF",
+   "#000000",
+   100.0
+  ],
+  [
+   "#000000",
+   "#808080",
+   39.9345
+  ],
+  [
+   "#808080",
+   "#FAFAFA",
+   32.3054
+  ],
+  [
+   "#FAFAFA",
+   "#0A0A0A",
+   95.4486
+  ],
+  [
+   "#0A0A0A",
+   "#FF0000",
+   49.2842
+  ],
+  [
+   "#FF0000",
+   "#00FF00",
+   86.6082
+  ],
+  [
+   "#00FF00",
+   "#0000FF",
+   83.1859
+  ],
+  [
+   "#0000FF",
+   "#FFFF00",
+   103.427
+  ],
+  [
+   "#FFFF00",
+   "#FFF200",
+   3.4704
+  ],
+  [
+   "#FFF200",
+   "#FFD300",
+   9.4103
+  ],
+  [
+   "#FFD300",
+   "#00FFFF",
+   44.5841
+  ],
+  [
+   "#00FFFF",
+   "#FF00FF",
+   57.9835
+  ],
+  [
+   "#FF00FF",
+   "#79B5D4",
+   38.3061
+  ],
+  [
+   "#79B5D4",
+   "#C0392B",
+   53.898
+  ],
+  [
+   "#C0392B",
+   "#2E8B57",
+   60.3616
+  ],
+  [
+   "#2E8B57",
+   "#8B4513",
+   46.4476
+  ],
+  [
+   "#8B4513",
+   "#E6C229",
+   44.5525
+  ],
+  [
+   "#E6C229",
+   "#4B0082",
+   90.2783
+  ],
+  [
+   "#4B0082",
+   "#F5DEB3",
+   81.1023
+  ],
+  [
+   "#F5DEB3",
+   "#1C1C1C",
+   80.6039
+  ],
+  [
+   "#1C1C1C",
+   "#D2B48C",
+   61.2934
+  ],
+  [
+   "#D2B48C",
+   "#A52A2A",
+   42.6915
+  ],
+  [
+   "#A52A2A",
+   "#7B68EE",
+   40.9488
+  ],
+  [
+   "#7B68EE",
+   "#FFFFFF",
+   44.6088
+  ]
+ ],
+ "guess_color": {
+  "Burnt Sienna": {
+   "L": 34.24,
+   "a": 17.02,
+   "b": 13.69,
+   "gloss": 13.63,
+   "hex": "#70463C",
+   "item_number": "1020",
+   "lightfastness": "Excellent",
+   "munsell": {
+    "chroma": 4.0,
+    "hue": "0.6 YR",
+    "value": 3.4
+   },
+   "opacity": "opaque",
+   "pigment_code": "PBr7",
+   "series": 1,
+   "source": "golden",
+   "tint_strength": 80.56,
+   "viscosity_cps": [
+    20000,
+    23000
+   ]
+  },
+  "Cadmium Red": {
+   "L": null,
+   "a": null,
+   "b": null,
+   "gloss": null,
+   "hex": "#E8130A",
+   "item_number": null,
+   "lightfastness": null,
+   "munsell": null,
+   "opacity": null,
+   "pigment_code": null,
+   "series": null,
+   "source": "keyword",
+   "tint_strength": null,
+   "viscosity_cps": null
+  },
+  "Ultramarine Blue": {
+   "L": 24.11,
+   "a": 14.01,
+   "b": -27.81,
+   "gloss": 23.89,
+   "hex": "#353463",
+   "item_number": "1400",
+   "lightfastness": "Excellent",
+   "munsell": {
+    "chroma": 7.1,
+    "hue": "9.4 PB",
+    "value": 2.3
+   },
+   "opacity": "semi-transparent",
+   "pigment_code": "PB29",
+   "series": 2,
+   "source": "golden",
+   "tint_strength": 79.94,
+   "viscosity_cps": [
+    23000,
+    27000
+   ]
+  },
+  "Zzzz Unknown": {
+   "L": null,
+   "a": null,
+   "b": null,
+   "gloss": null,
+   "hex": "#808080",
+   "item_number": null,
+   "lightfastness": null,
+   "munsell": null,
+   "opacity": null,
+   "pigment_code": null,
+   "series": null,
+   "source": "fallback",
+   "tint_strength": null,
+   "viscosity_cps": null
+  }
+ },
+ "known_issues": {},
+ "munsell": {
+  "#000000": "N0.0",
+  "#0000FF": "7.2PB 3.2/26.3",
+  "#00FF00": "9.8GY 8.7/18.5",
+  "#00FFFF": "9.0BG 9.1/10.0",
+  "#0A0A0A": "N0.3",
+  "#1C1C1C": "N1.0",
+  "#2E8B57": "2.3G 5.1/7.6",
+  "#4B0082": "0.8P 2.0/15.8",
+  "#79B5D4": "9.7B 7.0/6.2",
+  "#7B68EE": "9.5PB 5.1/17.7",
+  "#808080": "N5.3",
+  "#8B4513": "4.1YR 3.7/8.3",
+  "#A52A2A": "7.2R 3.7/11.2",
+  "#C0392B": "8.0R 4.4/12.7",
+  "#D2B48C": "9.8YR 7.4/3.8",
+  "#E6C229": "4.6Y 7.9/10.6",
+  "#F5DEB3": "1.4Y 8.9/3.3",
+  "#FAFAFA": "N9.8",
+  "#FF0000": "7.8R 5.2/20.6",
+  "#FF00FF": "8.0P 5.9/25.7",
+  "#FFD300": "4.1Y 8.6/12.4",
+  "#FFF200": "8.1Y 9.4/13.4",
+  "#FFFF00": "7.8Y 9.7/5.6",
+  "#FFFFFF": "N10.0"
+ },
+ "naming": {
+  "#000000": {
+   "family": "blacks",
+   "mix_name": "Black"
+  },
+  "#0000FF": {
+   "family": "blues",
+   "mix_name": "Very Dark Blue"
+  },
+  "#00FF00": {
+   "family": "greens",
+   "mix_name": "Extremely Light Green \u2013 Yellow Shade"
+  },
+  "#00FFFF": {
+   "family": "blues",
+   "mix_name": "Extremely Light Blue \u2013 Green Shade"
+  },
+  "#0A0A0A": {
+   "family": "blacks",
+   "mix_name": "Black"
+  },
+  "#1C1C1C": {
+   "family": "blacks",
+   "mix_name": "Black"
+  },
+  "#2E8B57": {
+   "family": "greens",
+   "mix_name": "Medium Green"
+  },
+  "#4B0082": {
+   "family": "violets",
+   "mix_name": "Very Dark Violet"
+  },
+  "#79B5D4": {
+   "family": "blues",
+   "mix_name": "Extremely Light Blue"
+  },
+  "#7B68EE": {
+   "family": "blues",
+   "mix_name": "Light Blue \u2013 Violet Shade"
+  },
+  "#808080": {
+   "family": "greys",
+   "mix_name": "Grey"
+  },
+  "#8B4513": {
+   "family": "oranges",
+   "mix_name": "Dark Orange \u2013 Red Shade"
+  },
+  "#A52A2A": {
+   "family": "reds",
+   "mix_name": "Dark Red \u2013 Orange Shade"
+  },
+  "#C0392B": {
+   "family": "reds",
+   "mix_name": "Medium Red \u2013 Orange Shade"
+  },
+  "#D2B48C": {
+   "family": "oranges",
+   "mix_name": "Very Light Orange \u2013 Yellow Shade"
+  },
+  "#E6C229": {
+   "family": "yellows",
+   "mix_name": "Medium Yellow \u2013 Orange Shade"
+  },
+  "#F5DEB3": {
+   "family": "oranges",
+   "mix_name": "Extremely Light Orange"
+  },
+  "#FAFAFA": {
+   "family": "whites",
+   "mix_name": "White"
+  },
+  "#FF0000": {
+   "family": "reds",
+   "mix_name": "Light Red \u2013 Orange Shade"
+  },
+  "#FF00FF": {
+   "family": "violets",
+   "mix_name": "Very Light Violet \u2013 Red Shade"
+  },
+  "#FFD300": {
+   "family": "yellows",
+   "mix_name": "Medium Yellow \u2013 Orange Shade"
+  },
+  "#FFF200": {
+   "family": "yellows",
+   "mix_name": "Very Light Yellow"
+  },
+  "#FFFF00": {
+   "family": "yellows",
+   "mix_name": "Very Light Yellow"
+  },
+  "#FFFFFF": {
+   "family": "whites",
+   "mix_name": "White"
+  },
+  "color_name_cases": [
+   [
+    50,
+    5,
+    30,
+    "reds",
+    "Grey"
+   ],
+   [
+    80,
+    60,
+    90,
+    "yellows",
+    "Medium Yellow \u2013 Orange Shade"
+   ],
+   [
+    20,
+    40,
+    260,
+    "blues",
+    "Extremely Dark Blue"
+   ],
+   [
+    60,
+    3,
+    0,
+    "greys",
+    "Grey"
+   ],
+   [
+    95,
+    2,
+    100,
+    "whites",
+    "White"
+   ],
+   [
+    10,
+    1,
+    0,
+    "blacks",
+    "Black"
+   ]
+  ]
+ },
+ "solver": {
+  "empty_pool": null,
+  "locked": {
+   "achieved_hex": "#82B1CA",
+   "delta_e": 2.4,
+   "ingredients": [
+    {
+     "brand": "Liquitex Basics Acrylic",
+     "custom": false,
+     "extracted": false,
+     "hex": "#FFFFFF",
+     "name": "Transparent Mixing White",
+     "number": "6-55",
+     "percentage": 44.0
+    },
+    {
+     "brand": "Liquitex Basics Acrylic",
+     "custom": false,
+     "extracted": false,
+     "hex": "#547BBD",
+     "name": "Light Blue Violet",
+     "number": "6-25",
+     "percentage": 39.0
+    },
+    {
+     "brand": "Liquitex Basics Acrylic",
+     "custom": false,
+     "extracted": false,
+     "hex": "#003C28",
+     "name": "Phthalocyanine Green",
+     "number": "6-37",
+     "percentage": 17.0
+    }
+   ]
+  },
+  "pool_numbers": [
+   "6-37",
+   "6-38",
+   "6-20",
+   "6-25",
+   "6-45",
+   "6-39",
+   "6-40",
+   "6-54",
+   "6-57",
+   "6-5",
+   "6-6",
+   "6-8",
+   "6-9",
+   "6-18",
+   "6-21",
+   "6-55",
+   "6-56",
+   "6-1",
+   "6-2"
+  ],
+  "recipes": {
+   "#000000": {
+    "achieved_hex": "#212A33",
+    "delta_e": 12.0,
+    "ingredients": [
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#00311D",
+      "name": "Hooker\u2019s Green Hue Permanent",
+      "number": "6-38",
+      "percentage": 64.5
+     },
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#520A61",
+      "name": "Deep Violet",
+      "number": "6-21",
+      "percentage": 31.5
+     },
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#806822",
+      "name": "Bronze Yellow",
+      "number": "6-45",
+      "percentage": 4.0
+     }
+    ]
+   },
+   "#00FF00": {
+    "achieved_hex": "#7DE74B",
+    "delta_e": 7.3,
+    "ingredients": [
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#00AE5F",
+      "name": "Light Green Permanent",
+      "number": "6-40",
+      "percentage": 43.0
+     },
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#FFF200",
+      "name": "Cadmium Yellow Light Hue",
+      "number": "6-1",
+      "percentage": 37.0
+     },
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#FFFFFF",
+      "name": "Transparent Mixing White",
+      "number": "6-55",
+      "percentage": 20.0
+     }
+    ]
+   },
+   "#79B5D4": {
+    "achieved_hex": "#7FB3CD",
+    "delta_e": 1.6,
+    "ingredients": [
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#547BBD",
+      "name": "Light Blue Violet",
+      "number": "6-25",
+      "percentage": 51.0
+     },
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#FFFFFF",
+      "name": "Transparent Mixing White",
+      "number": "6-55",
+      "percentage": 37.0
+     },
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#00AE5F",
+      "name": "Light Green Permanent",
+      "number": "6-40",
+      "percentage": 12.0
+     }
+    ]
+   },
+   "#C0392B": {
+    "achieved_hex": "#BF3D2F",
+    "delta_e": 0.8,
+    "ingredients": [
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#EE3342",
+      "name": "Cadmium Red Medium Hue",
+      "number": "6-9",
+      "percentage": 71.0
+     },
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#806822",
+      "name": "Bronze Yellow",
+      "number": "6-45",
+      "percentage": 17.0
+     },
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#00311D",
+      "name": "Hooker\u2019s Green Hue Permanent",
+      "number": "6-38",
+      "percentage": 12.0
+     }
+    ]
+   },
+   "#FFFFFF": {
+    "achieved_hex": "#FFFFFF",
+    "delta_e": 0.0,
+    "ingredients": [
+     {
+      "brand": "Liquitex Basics Acrylic",
+      "custom": false,
+      "extracted": false,
+      "hex": "#FFFFFF",
+      "name": "Transparent Mixing White",
+      "number": "6-55",
+      "percentage": 100.0
+     }
+    ]
+   }
+  },
+  "single_color_pool": {
+   "achieved_hex": "#003C28",
+   "delta_e": 52.6,
+   "ingredients": [
+    {
+     "brand": "Liquitex Basics Acrylic",
+     "custom": false,
+     "extracted": false,
+     "hex": "#003C28",
+     "name": "Phthalocyanine Green",
+     "number": "6-37",
+     "percentage": 100.0
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=@NAME@
+GenericName=Paint color mixing
+Comment=Color library, mixing and matching workbench for paint
+Exec="@PROJECT@/run-colorbench.sh"
+Path=@PROJECT@
+Icon=@ICON@
+Terminal=false
+Categories=Graphics;
+Keywords=paint;color;colour;mixing;acrylic;oil;
+StartupNotify=true
+StartupWMClass=ColorBench
+Actions=Stop;
+
+[Desktop Action Stop]
+Name=Stop @NAME@
+Exec="@PROJECT@/run-colorbench.sh" --stop
+Icon=process-stop

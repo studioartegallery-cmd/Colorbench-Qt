@@ -1,0 +1,1118 @@
+plate,hue,tone,name,hex
+1,1,b,Begonia Rose,#F76470
+1,1,d,Eosine Pink,#FD8790
+1,1,f,Hermosa Pink,#F9C4CB
+1,1,i,Carmine,#932F31
+1,1,k,Ox-blood Red,#7A3633
+1,1,m,Victoria Lake,#623C38
+1,1,—,Spectrum Red,#A43530
+1,3,b,Rose Doree,#E9696B
+1,3,d,Geranium Pink,#FC838A
+1,3,f,La France Pink,#FDBDC5
+1,3,i,Nopal Red,#C33837
+1,3,k,Garnet Brown,#813932
+1,3,m,Maroon,#5B3B34
+1,3,—,Scarlet-Red,#E12A32
+1,5,b,Peach Red,#F9725C
+1,5,d,Strawberry Pink,#FD8A73
+1,5,f,Shrimp Pink,#FDCABC
+1,5,i,Brazil Red,#B5402D
+1,5,k,Morocco Red,#823E30
+1,5,m,Claret Brown,#693C33
+1,5,—,Scarlet,#E94527
+2,11,b,Salmon-Orange,#FE9149
+2,11,d,Light Salmon-Orange,#FEAD82
+2,11,f,Orange-Pink,#FECBA7
+2,11,i,Orange-Rufous,#CB6325
+2,11,k,Sanford's Brown,#A1562F
+2,11,m,Auburn,#80543C
+2,11,—,Orange Chrome,#FD7D1F
+2,7,b,Grenadine,#FE815E
+2,7,d,Grenadine Pink,#FE9F86
+2,7,f,Safrano Pink,#FECCBE
+2,7,i,English Red,#BD512B
+2,7,k,Mahogany Red,#814831
+2,7,m,Bay,#744B39
+2,7,—,Grenadine Red,#F4511F
+2,9,b,Bittersweet Orange,#FE8250
+2,9,d,Bittersweet Pink,#FD9F7F
+2,9,f,Orient Pink,#FEC5AF
+2,9,i,Mars Orange,#C05528
+2,9,k,Burnt Sienna,#964A2D
+2,9,m,Chestnut,#7D4831
+2,9,—,Flame Scarlet,#FD6B2F
+3,13,b,Mikado Orange,#FE9443
+3,13,d,Capucine Orange,#FEB159
+3,13,f,Capucine Buff,#FDCC98
+3,13,i,Xanthine Orange,#D06D1D
+3,13,k,Amber Brown,#985B2C
+3,13,m,Argus Brown,#795331
+3,13,—,Cadmium Orange,#FE7F17
+3,15,b,Capucine Yellow,#FEAB3A
+3,15,d,Orange-Buff,#FED39C
+3,15,f,Pale Yellow-Orange,#FED39C
+3,15,i,Mars Yellow,#C3761A
+3,15,k,Sudan Brown,#97622D
+3,15,m,Brussels Brown,#805B36
+3,15,—,Orange,#FE8E07
+3,17,b,Deep Chrome,#FEB239
+3,17,d,Light Orange-Yellow,#FECF55
+3,17,f,Pale Orange-Yellow,#FED590
+3,17,i,Raw Sienna,#C38213
+3,17,k,Antique Brown,#96662A
+3,17,m,Raw Umber,#695332
+3,17,—,Cadmium Yellow,#FDAE00
+4,19,b,Apricot Yellow,#ECBE57
+4,19,d,Buff-Yellow,#FBCD77
+4,19,f,Maize Yellow,#FCE09A
+4,19,i,Aniline Yellow,#D5A414
+4,19,k,Orange-Citrine,#947629
+4,19,m,Medal Bronze,#756033
+4,19,—,Light Cadmium,#CDAA47
+4,21,b,Empire Yellow,#C1AD57
+4,21,d,Pinard Yellow,#FEE97F
+4,21,f,Baryta Yellow,#E2CF8F
+4,21,i,Sulphine Yellow,#C6A641
+4,21,k,Citrine,#957F3A
+4,21,m,Dark Citrine,#776B39
+4,21,—,Lemon Chrome,#FED01D
+4,23,b,Pale Lemon Yellow,#FEE562
+4,23,d,Picnic Yellow,#FEE769
+4,23,f,Martius Yellow,#FCEB9F
+4,23,i,Pyrite Yellow,#BDA33F
+4,23,k,Warbler Green,#908538
+4,23,m,Olive-Green,#6D6D3F
+4,23,—,Lemon Yellow,#D4BD4E
+5,25,b,Light Greenish Yellow,#C3B360
+5,25,d,Pale Greenish Yellow,#C2B373
+5,25,f,Sulphur Yellow,#FAEDAD
+5,25,i,Oil Yellow,#B7AB46
+5,25,k,Yellowish Oil Green,#8D8745
+5,25,m,Calla Green,#6E7644
+5,25,—,Greenish Yellow,#C1B34D
+5,27,b,Green-Yellow,#E5E26D
+5,27,d,Light Green-Yellow,#F0ED91
+5,27,f,Pale Green-Yellow,#F8EEA3
+5,27,i,Javel Green,#B7B042
+5,27,k,Oil Green,#848944
+5,27,m,Cerro Green,#6B7544
+5,27,—,Bright Green-Yellow,#C6C34C
+5,29,b,Viridine Yellow,#B1C060
+5,29,d,Light Viridine Yellow,#C2B870
+5,29,f,Pale Viridine Yellow,#F4F0AC
+5,29,i,Cosse Green,#AAAE46
+5,29,k,Lettuce Green,#92984F
+5,29,m,Spinach Green,#687B4F
+5,29,—,Neva Green,#A3B65C
+6,31,b,Clear Yellow-Green,#E7DD63
+6,31,d,Light Yellow-Green,#EEE072
+6,31,f,Pale Yellow-Green,#DAE7AD
+6,31,i,Calliste Green,#B6B14B
+6,31,k,Parrot Green,#888C4D
+6,31,m,Cedar Green,#636F4C
+6,31,—,Yellow-Green,#DAD23F
+6,33,b,Vanderpoel's Green,#81A872
+6,33,d,Viridine Green,#DDE490
+6,33,f,Light Viridine Green,#EFECB0
+6,33,i,Scheele's Green,#A4AB59
+6,33,k,Grass Green,#737F52
+6,33,m,Cossack Green,#486D4D
+6,33,—,Night Green,#C6D857
+6,35,b,Cendre Green,#7DC18B
+6,35,d,Light Cendre Green,#A6D89C
+6,35,f,Pale Cendre Green,#ECECBC
+6,35,i,Peacock Green,#548B67
+6,35,k,Meadow Green,#4C785F
+6,35,m,Antique Green,#3F6352
+6,35,—,Emerald Green,#9ACF7E
+7,37,b,Chrysoprase Green,#8ACA8D
+7,37,d,Neuvider Green,#B9DFA8
+7,37,f,Opaline Green,#DCE9C2
+7,37,i,Viridian Green,#0C8970
+7,37,k,Dark Viridian Green,#107F6D
+7,37,m,Diamine Green,#396F5E
+7,37,—,Vivid Green,#36A57B
+7,39,b,Tyrolite Green,#56AEA1
+7,39,d,Light Blue-Green,#84D0BA
+7,39,f,Pale Blue-Green,#D5EFD1
+7,39,i,Guinea Green,#0D7672
+7,39,k,Wall Green,#047571
+7,39,m,Anthracene Green,#297069
+7,39,—,Skobeloff Green,#038C84
+7,41,b,Venice Green,#5CC8B9
+7,41,d,Turquoise Green,#8DD8C8
+7,41,f,Pale Turquoise Green,#C1DED1
+7,41,i,Ethyl Green,#087A83
+7,41,k,Sorrento Green,#116F75
+7,41,m,Myrtle Green,#196164
+7,41,—,Benzol Green,#0194A5
+8,43,b,Cendre Blue,#57B0CA
+8,43,d,Calamine Blue,#81CCDC
+8,43,f,Beryl Blue,#B6E4EB
+8,43,i,Peacock Blue,#026998
+8,43,k,Patent Blue,#145A72
+8,43,m,Blackish Green-Blue,#0C5A71
+8,43,—,Italian Blue,#0493BA
+8,45,b,Light Cerulean Blue,#66AFE2
+8,45,d,Pale Cerulean Blue,#94CCED
+8,45,f,Pale Blue (Ethyl Blue),#BDE2EC
+8,45,i,Oxide Blue,#036AAD
+8,45,k,Antwerp Blue,#085D93
+8,45,m,Marine Blue,#1F5B7E
+8,45,—,Cerulean Blue,#0D88CD
+8,47,b,Light Methyl Blue,#5AA2DF
+8,47,d,Pale Methyl Blue,#91C4E4
+8,47,f,Pallid Methyl Blue,#BFE0F3
+8,47,i,Leitch's Blue,#0E61A8
+8,47,k,Paris Blue,#285F93
+8,47,m,Berlin Blue,#285675
+8,47,—,Methyl Blue,#2378CA
+9,49,b,Salvia Blue,#6190EB
+9,49,d,Mazarine Blue,#8EB5F2
+9,49,f,Pale Mazarine Blue,#C4DAF6
+9,49,i,Ultramarine Blue,#195DC6
+9,49,k,Rood's Blue,#2B57A8
+9,49,m,Prussian Blue,#335084
+9,49,—,Spectrum Blue,#196CD6
+9,51,b,Amparo Blue,#7292EC
+9,51,d,Light Amparo Blue,#8FB0F3
+9,51,f,Pale Amparo Blue,#C3D5F7
+9,51,i,Lyons Blue,#2554C2
+9,51,k,Helvetia Blue,#3851A1
+9,51,m,Cyanine Blue,#354B86
+9,51,—,Bradley's Blue,#3267D5
+9,53,b,Light Violet-Blue,#8297DF
+9,53,d,Pale Violet-Blue,#A3B5EC
+9,53,f,Pallid Violet-Blue,#C1CEEF
+9,53,i,Smalt Blue,#4A57B3
+9,53,k,Hay's Blue,#3B4C94
+9,53,m,Azurite Blue,#434D7B
+9,53,—,Phenyl Blue,#3E5CCD
+10,55,b,Light Blue-Violet,#8993E1
+10,55,d,Pale Blue-Violet,#ADBAF3
+10,55,f,Pallid Blue-Violet,#CED2F4
+10,55,i,Deep Blue-Violet,#514E9F
+10,55,k,Hyacinth Blue,#504988
+10,55,m,Dark Aniline Blue,#364261
+10,55,—,Blue-Violet,#5E4EC4
+10,57,b,Light Bluish Violet,#8D8EDD
+10,57,d,Pale Bluish Violet,#B2B6EF
+10,57,f,Pallid Bluish Violet,#CDCEF5
+10,57,i,Violet Ultramarine,#5E47AB
+10,57,k,Roslyn Blue,#50457E
+10,57,m,Dark Bluish Violet,#454360
+10,57,—,Bluish Violet,#6245C0
+10,59,b,Light Violet,#958DD6
+10,59,d,Pale Violet,#B3AFE7
+10,59,f,Pallid Violet,#CECAF1
+10,59,i,Royal Purple,#69519A
+10,59,k,Dark Violet,#534C7C
+10,59,m,Blackish Violet,#473B63
+10,59,—,Spectrum Violet,#6740A6
+11,61,b,Hortense Violet,#AA6FCA
+11,61,d,Light Hortense Violet,#C17CD3
+11,61,f,Pale Hortense Violet,#E0B7F2
+11,61,i,Hyacinth Violet,#7D368B
+11,61,k,Mulberry Purple,#65416F
+11,61,m,Fluorite Violet,#503B59
+11,61,—,Amethyst Violet,#823BAC
+11,63,b,Amparo Purple,#B775CA
+11,63,d,Light Amparo Purple,#CF91DA
+11,63,f,Pale Amparo Purple,#EBB3F1
+11,63,i,Pansy Violet,#843D75
+11,63,k,Cotinga Purple,#683B67
+11,63,m,Prune Purple,#543556
+11,63,—,Violet-Purple,#A13CA8
+11,65,b,Phlox Purple,#C961B5
+11,65,d,Light Phlox Purple,#DA89DA
+11,65,f,Phlox Pink,#F0BEEA
+11,65,i,Rood's Violet,#894067
+11,65,k,Raisin Purple,#7E4165
+11,65,m,Blackish Purple,#59364B
+11,65,—,Purple (True),#BE27A0
+12,67,b,Mallow Purple,#DD68B3
+12,67,d,Light Mallow Purple,#E989CE
+12,67,f,Mallow Pink,#F7AFEB
+12,67,i,Aster Purple,#A13967
+12,67,k,Dahlia Purple,#6F314F
+12,67,m,Blackish Red-Purple,#5B3644
+12,67,—,Rhodamine Purple,#D02395
+12,69,b,Tyrian Pink,#E661A0
+12,69,d,Amaranth Pink,#F190CE
+12,69,f,Pale Amaranth Pink,#FCC0EE
+12,69,i,Amaranth Purple,#A73058
+12,69,k,Pansy Purple,#843751
+12,69,m,Violet Carmine,#61373D
+12,69,—,Tyrian Rose,#DA2068
+12,71,b,Rose Color,#EA598F
+12,71,d,Deep Rose-Pink,#F892BD
+12,71,f,Rose Pink,#FEC2E4
+12,71,i,Pomegranate Purple,#B83250
+12,71,k,Bordeaux,#75343D
+12,71,m,Burnt Lake,#653B3B
+12,71,—,Rose Red,#D1294E
+13,1′,b,Old Rose,#D9696F
+13,1′,d,Alizarine Pink,#E4979F
+13,1′,f,Venetian Pink,#F2BFBF
+13,1′,i,Acajou Red,#A15252
+13,1′,k,Vandyke Red,#814042
+13,1′,m,Hay's Maroon,#654543
+13,1′,—,Eugenia Red,#C9565B
+13,3′,b,Light Jasper Red,#E36D6D
+13,3′,d,Jasper Pink,#E99193
+13,3′,f,Chatenay Pink,#EEC0BD
+13,3′,i,Pompeian Red,#AC524C
+13,3′,k,Madder Brown,#854841
+13,3′,m,Diamine Brown,#634644
+13,3′,—,Jasper Red,#D9544F
+13,5′,b,Light Coral Red,#EE7767
+13,5′,d,Coral Pink,#E49489
+13,5′,f,Flesh Pink,#F0C2B8
+13,5′,i,Dragon's-blood Red,#B95142
+13,5′,k,Brick Red,#915248
+13,5′,m,Hessian Brown,#67433E
+13,5′,—,Coral Red,#DC5C4B
+14,11′,b,Apricot Buff,#E99A6C
+14,11′,d,Salmon-Buff,#FDC39C
+14,11′,f,Seashell Pink,#F6D6BC
+14,11′,i,Cinnamon-Rufous,#BA6A4B
+14,11′,k,Hazel,#A36442
+14,11′,m,Chestnut-Brown,#6F574C
+14,11′,—,Apricot Orange,#F08455
+14,7′,b,Carrot Red,#E18674
+14,7′,d,Flesh Color,#F1A58D
+14,7′,f,Pale Flesh Color,#F5CEC0
+14,7′,i,Vinaceous-Rufous,#B55A40
+14,7′,k,Hay's Russet,#92513E
+14,7′,m,Liver Brown,#65473E
+14,7′,—,Carnelian Red,#EB7455
+14,9′,b,Flesh Ocher,#F09470
+14,9′,d,Salmon Color,#F3AB89
+14,9′,f,Pale Salmon Color,#F8D6C1
+14,9′,i,Ferruginous,#B36149
+14,9′,k,Kaiser Brown,#935641
+14,9′,m,Carob Brown,#6C564A
+14,9′,—,Rufous,#E97C55
+15,13′,b,Ochraceous-Salmon,#FAA66E
+15,13′,d,Light Ochraceous-Salmon,#EEBA92
+15,13′,f,Pale Ochraceous-Salmon,#FED9BB
+15,13′,i,Tawny,#C27946
+15,13′,k,Russet,#966443
+15,13′,m,Mars Brown,#775742
+15,13′,—,Zinc Orange,#ED8D4B
+15,15′,b,Ochraceous-Buff,#EEAA69
+15,15′,d,Light Ochraceous-Buff,#FBC490
+15,15′,f,Pale Ochraceous-Buff,#FCD9B6
+15,15′,i,Ochraceous-Tawny,#C68545
+15,15′,k,Cinnamon-Brown,#916744
+15,15′,m,Prout's Brown,#78593E
+15,15′,—,Ochraceous-Orange,#F0953B
+15,17′,b,Antimony Yellow,#F9B867
+15,17′,d,Warm Buff,#F9C78E
+15,17′,f,Light Buff,#FDE0B6
+15,17′,i,Buckthorn Brown,#BC8745
+15,17′,k,Dresden Brown,#8C6B40
+15,17′,m,Mummy Brown,#68553D
+15,17′,—,Yellow Ocher,#DF9A44
+16,19′,b,Mustard Yellow,#F4C863
+16,19′,d,Naples Yellow,#ECCE88
+16,19′,f,Cream Color,#FBE1A8
+16,19′,i,Old Gold,#BB9949
+16,19′,k,Buffy Citrine,#98834A
+16,19′,m,Saccardo's Olive,#81744C
+16,19′,—,Primuline Yellow,#EFB83E
+16,21′,b,Amber Yellow,#F4D362
+16,21′,d,Straw Yellow,#FCE499
+16,21′,f,Massicot Yellow,#F6E4A6
+16,21′,i,Olive Lake,#9E894C
+16,21′,k,Dull Citrine,#8D8552
+16,21′,m,Olive-Citrine,#6F6D44
+16,21′,—,Wax Yellow,#F0C441
+16,23′,b,Citron Yellow,#F4DD6E
+16,23′,d,Barium Yellow,#F9E38C
+16,23′,f,Naphthalene Yellow,#F9E9A7
+16,23′,i,Yellowish Citrine,#AD9E4B
+16,23′,k,Serpentine Green,#8B8647
+16,23′,m,Roman Green,#6F7044
+16,23′,—,Strontian Yellow,#F6D14B
+17,25′,b,Chalcedony Yellow,#E3D57D
+17,25′,d,Light Chalcedony Yellow,#F1E595
+17,25′,f,Pale Chalcedony Yellow,#F0E8B5
+17,25′,i,Courge Green,#A19F63
+17,25′,k,Light Hellebore Green,#7E825E
+17,25′,m,Hellebore Green,#646E46
+17,25′,—,Bright Chalcedony Yellow,#DFD26A
+17,27′,b,Clear Dull Green Yellow,#E2DC7C
+17,27′,d,Light Dull Green-Yellow,#E4E197
+17,27′,f,Pale Dull Green-Yellow,#EFE9B0
+17,27′,i,Biscay Green,#979E65
+17,27′,k,Light Elm Green,#7F8960
+17,27′,m,Elm Green,#606D4B
+17,27′,—,Dull Green-Yellow,#C7C76A
+17,29′,b,Lumiere Green,#CBD47E
+17,29′,d,Light Lumiere Green,#D9DF9A
+17,29′,f,Pale Lumiere Green,#E5E7B2
+17,29′,i,Light Bice Green,#879767
+17,29′,k,Bice Green,#7F9269
+17,29′,m,Forest Green,#62754B
+17,29′,—,Apple Green,#B0BC69
+18,31′,b,Rivage Green,#B2CC81
+18,31′,d,Veronese Green,#CADA96
+18,31′,f,Pale Veronese Green,#DFE7B9
+18,31′,i,Rinnemann's Green,#779064
+18,31′,k,Civette Green,#688462
+18,31′,m,Varley's Green,#55694C
+18,31′,—,Mineral Green,#ADBE60
+18,33′,b,Light Oriental Green,#8ABB8A
+18,33′,d,Tiber Green,#BDD99F
+18,33′,f,Pale Tiber Green,#DAE5B4
+18,33′,i,Winter Green,#6A8F69
+18,33′,k,Hay's Green,#5C825D
+18,33′,m,Dark Yellowish Green,#516B54
+18,33′,—,Oriental Green,#75AC79
+18,35′,b,Paris Green,#84B289
+18,35′,d,Light Paris Green,#B4D2A5
+18,35′,f,Oural Green,#D0E0BA
+18,35′,i,Killarney Green,#63926F
+18,35′,k,Ackermann's Green,#528565
+18,35′,m,Dark Green,#4B6A56
+18,35′,—,Motmot Green,#669D7A
+19,37′,b,Cobalt Green,#7BC6A0
+19,37′,d,Variscite Green,#A2D4B5
+19,37′,f,Dull Opaline Green,#C9E3CC
+19,37′,i,Zinc Green,#5A8E74
+19,37′,k,Dark Zinc Green,#4C7866
+19,37′,m,Bottle Green,#375F57
+19,37′,—,Verdigris Green,#469C7E
+19,39′,b,Light Sulphate Green,#6EC5B2
+19,39′,d,Pale Sulphate Green,#9DD6C3
+19,39′,f,Microcline Green,#C1E4D4
+19,39′,i,Dark Sulphate Green,#498D7A
+19,39′,k,Dark Cinnabar Green,#3E776A
+19,39′,m,Duck Green,#295C5C
+19,39′,—,Sulphate Green,#419F90
+19,41′,b,Beryl Green,#64BCBA
+19,41′,d,Nile Blue,#8CCAC4
+19,41′,f,Pale Nile Blue,#B9DED7
+19,41′,i,Sea Green,#388783
+19,41′,k,Prussian Green,#2D7A72
+19,41′,m,Invisible Green,#39615C
+19,41′,—,Methyl Green,#409A9B
+20,43′,b,Bremen Blue,#68BECB
+20,43′,d,Lumiere Blue,#99C1BC
+20,43′,f,Etain Blue,#BACCC8
+20,43′,i,Capri Blue,#278794
+20,43′,k,Jouvence Blue,#1B717A
+20,43′,m,Dusky Green-Blue 1,#285C60
+20,43′,—,Motmot Blue,#3999AB
+20,45′,b,Squill Blue,#72AFD7
+20,45′,d,Light Squill Blue,#98C6E3
+20,45′,f,Persian Blue,#BED8EC
+20,45′,i,China Blue,#538BA9
+20,45′,k,Chessylite Blue,#417B96
+20,45′,m,Dark Chessylite Blue,#32606D
+20,45′,—,Mathews' Blue,#4894C4
+20,47′,b,Yale Blue,#84ABDD
+20,47′,d,Sky Blue,#95C1E7
+20,47′,f,Light Sky Blue,#BDD6ED
+20,47′,i,Vanderpoel's Blue,#5B88BA
+20,47′,k,Blanc's Blue,#376E9D
+20,47′,m,Dusky Greenish Blue,#2B5F7C
+20,47′,—,Olympic Blue,#5A93D1
+21,49′,b,Light Cadet Blue,#8AA7E4
+21,49′,d,Pale Cadet Blue,#A5BCED
+21,49′,f,Pale Grayish Blue,#C5D8F6
+21,49′,i,Cadet Blue,#5E7BB3
+21,49′,k,Deep Cadet Blue,#4E6B9B
+21,49′,m,Dark Cadet Blue,#476181
+21,49′,—,Clear Cadet Blue,#698ACE
+21,51′,b,Flax-flower Blue,#8A9FE4
+21,51′,d,Deep Wedgewood Blue,#ABB8F0
+21,51′,f,Wedgewood Blue,#C0CBF4
+21,51′,i,Diva Blue,#5A70B5
+21,51′,k,Dark Diva Blue,#51649F
+21,51′,m,Alizarine Blue,#42577D
+21,51′,—,Commelina Blue,#6980D5
+21,53′,b,Deep Lavender-Blue,#929AE0
+21,53′,d,Lavender-Blue,#A8B2EA
+21,53′,f,Light Lavender-Blue,#C1C7F2
+21,53′,i,Gentian Blue,#616AB3
+21,53′,k,Sailor Blue,#565F96
+21,53′,m,Navy Blue,#51597B
+21,53′,—,Cornflower Blue,#7078CE
+22,47*,b,King's Blue,#7896C1
+22,47*,d,Light King's Blue,#9EB4CC
+22,47*,f,Pale King's Blue,#C1CCD4
+22,47*,i,Jay Blue,#566D93
+22,47*,k,Gendarme Blue,#455D83
+22,47*,m,Hortense Blue,#2F425F
+22,47*,—,Venetian Blue,#6984BA
+22,49*,b,Neropalin Blue,#7E97C0
+22,49*,d,Light Neropalin Blue,#A2B6D2
+22,49*,f,Pale Neropalin Blue,#B8C5D6
+22,49*,i,Chapman's Blue,#5C729E
+22,49*,k,Eton Blue,#495E8B
+22,49*,m,Dusky Blue,#35405E
+22,49*,—,Ultramarine Ash,#6178B3
+22,51*,b,Forget-me-not Blue,#8AA0CB
+22,51*,d,Light Forget-me-not Blue,#A4B4D1
+22,51*,f,Pale Forget-me-not Blue,#BAC4D4
+22,51*,i,Grayish Violaceous Blue,#566693
+22,51*,k,Deep Dull Violaceous Blue,#47547D
+22,51*,m,Indulin Blue,#383C56
+22,51*,—,Dull Violaceous Blue,#5E72B1
+23,55′,b,Light Soft Blue-Violet,#8F95E3
+23,55′,d,Pale Soft Blue-Violet,#ABAFEA
+23,55′,f,Pallid Soft Blue-Violet,#C3C7F3
+23,55′,i,Deep Soft Blue-Violet,#6766A1
+23,55′,k,Dark Soft Blue-Violet,#59588F
+23,55′,m,Dusky Violet-Blue 1,#454E66
+23,55′,—,Soft Blue-Violet,#786FBA
+23,57′,b,Wistaria Blue,#9592DC
+23,57′,d,Light Wistaria Blue,#AFAEE9
+23,57′,f,Pale Wistaria Blue,#C1BFEE
+23,57′,i,Deep Soft Bluish Violet,#6E629A
+23,57′,k,Dark Soft Bluish Violet,#66588D
+23,57′,m,Dusky Blue-Violet 1,#4C4D6B
+23,57′,—,Soft Bluish Violet,#7F6CB5
+23,59′,b,Wistaria Violet,#A092DD
+23,59′,d,Light Wistaria Violet,#B5ADEC
+23,59′,f,Pale Wistaria Violet,#CAC4F1
+23,59′,i,Dauphin's Violet,#725C92
+23,59′,k,Blanc's Violet,#665888
+23,59′,m,Dusky Violet,#4F4C67
+23,59′,—,Bradley's Violet,#8060A2
+24,53*,b,Light Grayish Violet-Blue,#7E91CD
+24,53*,d,Pale Grayish Violet-Blue,#9FACD9
+24,53*,f,Pallid Grayish Violet-Blue,#B6BDD5
+24,53*,i,Grayish Violet-Blue,#5D6594
+24,53*,k,Dark Dull Violet-Blue,#485071
+24,53*,m,Urania Blue,#32364C
+24,53*,—,Dull Violet-Blue,#5969A8
+24,55*,b,Campanula Blue,#8A99D7
+24,55*,d,Light Campanula Blue,#A7B2DE
+24,55*,f,Pale Campanula Blue,#C7CCE3
+24,55*,i,Grayish Blue-Violet 1,#5D6194
+24,55*,k,Dark Grayish Blue-Violet,#4D4E75
+24,55*,m,Dusky Blue-Violet 2,#333550
+24,55*,—,Dull Blue-Violet 1,#5A64AA
+24,57*,b,Deep Chicory Blue,#808BCE
+24,57*,d,Chicory Blue,#99A1D6
+24,57*,f,Light Chicory Blue,#BABCDB
+24,57*,i,Deep Dull Bluish Violet 1,#5C5A88
+24,57*,k,Dark Dull Bluish Violet 1,#4C4B6F
+24,57*,m,Plum Purple,#35384E
+24,57*,—,Dull Bluish Violet 1,#5C5A9C
+25,61′,b,Lavender-Violet,#A788D6
+25,61′,d,Light Lavender-Violet,#B9A1E4
+25,61′,f,Pale Lavender-Violet,#D7C5E1
+25,61′,i,Haematoxylin Violet,#705089
+25,61′,k,Anthracene Violet,#5D4973
+25,61′,m,Dark Anthracene Violet,#434759
+25,61′,—,Pleroma Violet,#8759A2
+25,63′,b,Mauve,#A787CE
+25,63′,d,Light Mauve,#CFABDD
+25,63′,f,Pale Mauve,#D9C8EF
+25,63′,i,Litho Purple,#78588D
+25,63′,k,Madder Violet,#5F476A
+25,63′,m,Dark Madder Violet,#4A4559
+25,63′,—,Manganese Violet,#895C9B
+25,65′,b,Chinese Violet,#B382C6
+25,65′,d,Lilac,#CEACDA
+25,65′,f,Mauvette,#E0CAE2
+25,65′,i,Petunia Violet,#8D6196
+25,65′,k,Nigrosin Violet,#65476A
+25,65′,m,Dark Nigrosin Violet,#494251
+25,65′,—,Mathews' Purple,#9F5E9C
+26,67′,b,Liseran Purple,#D081BE
+26,67′,d,Rose-Purple,#E09DDF
+26,67′,f,Pale Rose-Purple,#E6C4D7
+26,67′,i,Dull Magenta Purple,#944B76
+26,67′,k,Dull Dark Purple,#7B4A6C
+26,67′,m,Dull Dusky Purple,#5B4558
+26,67′,—,Magenta,#AE5287
+26,69′,b,Light Rosolane Purple,#DD75AD
+26,69′,d,Pale Rosolane Purple,#E9A0C9
+26,69′,f,Rosolane Pink,#F1C4D8
+26,69′,i,Schoenfeld's Purple,#9D4673
+26,69′,k,Auricula Purple,#7A4660
+26,69′,m,Dusky Auricula Purple,#5E4556
+26,69′,—,Rosolane Purple,#BF507E
+26,71′,b,Spinel Pink,#D86C85
+26,71′,d,Thulite Pink,#EA98B5
+26,71′,f,Cameo Pink,#EEC8CD
+26,71′,i,Indian Lake,#8A4955
+26,71′,k,Dahlia Carmine,#76404D
+26,71′,m,Dark Maroon Purple,#64434D
+26,71′,—,Spinel Red,#CC526B
+27,1′′,b,Deep Vinaceous,#AF7678
+27,1′′,d,Vinaceous,#C6959C
+27,1′′,f,Pale Vinaceous,#D7B8BA
+27,1′′,i,Hydrangea Red,#9C6159
+27,1′′,k,Mineral Red,#895351
+27,1′′,m,Dark Mineral Red,#6B514E
+27,1′′,—,Dark Vinaceous,#A46464
+27,3′′,b,Light Corinthian Red,#B3AD9B
+27,3′′,d,Corinthian Pink,#CB9C9D
+27,3′′,f,Livid Pink,#EEC8C7
+27,3′′,i,Deep Corinthian Red,#9F605A
+27,3′′,k,Indian Red,#885853
+27,3′′,m,Dark Indian Red,#6E4E4B
+27,3′′,—,Corinthian Red,#9C6763
+27,5′′,b,Orange-Vinaceous,#C7887F
+27,5′′,d,Pinkish Vinaceous,#CDA19E
+27,5′′,f,Hydrangea Pink,#E1C1BA
+27,5′′,i,Ocher Red,#A66558
+27,5′′,k,Prussian Red,#895B51
+27,5′′,m,Haematite Red,#70524C
+27,5′′,—,Etruscan Red,#AD6B60
+28,11′′,b,Onion-skin Pink,#DA9678
+28,11′′,d,Buff-Pink,#E7B295
+28,11′′,f,Shell Pink,#F3D1BF
+28,11′′,i,Pecan Brown,#AE7257
+28,11′′,k,Rood's Brown,#8F6852
+28,11′′,m,Vandyke Brown,#6A5040
+28,11′′,—,Vinaceous-Tawny,#CB7F5A
+28,7′′,b,Congo Pink,#D48F7A
+28,7′′,d,Light Congo Pink,#E3B09F
+28,7′′,f,Pale Congo Pink,#E5C4B7
+28,7′′,i,Vinaceous-Russet,#A16F5B
+28,7′′,k,Cameo Brown,#886153
+28,7′′,m,Chocolate,#6D4E43
+28,7′′,—,Terra Cotta,#C4775D
+28,9′′,b,Japan Rose,#DC9176
+28,9′′,d,Vinaceous-Pink,#EBB69F
+28,9′′,f,Pale Vinaceous-Pink,#F1CFC2
+28,9′′,i,Cacao Brown,#AF755E
+28,9′′,k,Walnut Brown,#8F6450
+28,9′′,m,Burnt Umber,#6C5043
+28,9′′,—,Testaceous,#CB8062
+29,13′′,b,Vinaceous-Cinnamon,#D49772
+29,13′′,d,Light Vinaceous-Cinnamon,#E7B395
+29,13′′,f,Pale Cinnamon-Pink,#F5D3C3
+29,13′′,i,Mikado Brown,#AA7553
+29,13′′,k,Verona Brown,#8D6A4E
+29,13′′,m,Warm Sepia,#6E5644
+29,13′′,—,Orange-Cinnamon,#C48256
+29,15′′,b,Pinkish Cinnamon,#E0A074
+29,15′′,d,Light Pinkish Cinnamon,#E8BA96
+29,15′′,f,Pale Pinkish Cinnamon,#F3D4C2
+29,15′′,i,Sayal Brown,#AC7E56
+29,15′′,k,Snuff Brown,#8F6C4C
+29,15′′,m,Bister,#6C5640
+29,15′′,—,Cinnamon,#CC925F
+29,17′′,b,Cinnamon-Buff,#D9A874
+29,17′′,d,Pinkish Buff,#E8C098
+29,17′′,f,Pale Pinkish Buff,#F2D6BC
+29,17′′,i,Tawny-Olive,#AD8557
+29,17′′,k,Saccardo's Umber,#896F4C
+29,17′′,m,Sepia,#665841
+29,17′′,—,Clay Color,#C49253
+30,19′′,b,Chamois,#D4AC71
+30,19′′,d,Cream-Buff,#E5C18D
+30,19′′,f,Cartridge Buff,#F3DDBF
+30,19′′,i,Isabella Color,#A98856
+30,19′′,k,Light Brownish Olive,#8B7653
+30,19′′,m,Brownish Olive,#685C40
+30,19′′,—,Honey Yellow,#BC995A
+30,21′′,b,Deep Colonial Buff,#D4AC71
+30,21′′,d,Colonial Buff,#EBCE91
+30,21′′,f,Ivory Yellow,#F6E4C2
+30,21′′,i,Ecru-Olive,#AA9760
+30,21′′,k,Buffy Olive,#8C7C56
+30,21′′,m,Olive,#645F46
+30,21′′,—,Olive-Ocher,#C6A34C
+30,23′′,b,Reed Yellow,#DEC67F
+30,23′′,d,Primrose Yellow,#ECD596
+30,23′′,f,Marguerite Yellow,#F4E5BD
+30,23′′,i,Light Yellowish Olive,#A6955D
+30,23′′,k,Yellowish Olive,#7C764D
+30,23′′,m,Dark Greenish Olive,#5D5F44
+30,23′′,—,Olive-Yellow,#C5B554
+31,25′′,b,Citron Green,#C7B96F
+31,25′′,d,Chartreuse Yellow,#E4D394
+31,25′′,f,Seafoam Yellow,#EADFBB
+31,25′′,i,Mignonette Green,#A89E62
+31,25′′,k,Kronberg's Green,#7C7D52
+31,25′′,m,Ivy Green,#5D6346
+31,25′′,—,Lime Green,#BDB661
+31,27′′,b,Chrysolite Green,#C8C67F
+31,27′′,d,Deep Seafoam Green,#DACE8F
+31,27′′,f,Seafoam Green,#E9E0B7
+31,27′′,i,Rainette Green,#9C995F
+31,27′′,k,Jade Green,#767B4F
+31,27′′,m,Yew Green,#556147
+31,27′′,—,Deep Chrysolite Green,#AFB565
+31,29′′,b,Kildare Green,#B9C085
+31,29′′,d,Glass Green,#D9D296
+31,29′′,f,Pale Glass Green,#E4DCB1
+31,29′′,i,Light Cress Green,#949760
+31,29′′,k,Cress Green,#6E7E4F
+31,29′′,m,Dark Cress Green,#576347
+31,29′′,—,Absinthe Green,#A6B46C
+32,31′′,b,Turtle Green,#AFC181
+32,31′′,d,Light Turtle Green,#C3C08C
+32,31′′,f,Pale Turtle Green,#D9D6AE
+32,31′′,i,Chromium Green,#839261
+32,31′′,k,Deep Dull Yellow-Green 1,#6D7F5A
+32,31′′,m,Dark Dull Yellow-Green,#4F6044
+32,31′′,—,Deep Turtle Green,#89AB74
+32,33′′,b,Clear Fluorite Green,#A7C18B
+32,33′′,d,Light Fluorite Green,#CAD3A4
+32,33′′,f,Pale Fluorite Green,#DADDBC
+32,33′′,i,Shamrock Green,#78976A
+32,33′′,k,Deep Dull Yellow-Green 2,#637F61
+32,33′′,m,Empire Green,#4E644D
+32,33′′,—,Fluorite Green,#7CA97E
+32,35′′,b,Malachite Green,#9CBA89
+32,35′′,d,Olivine,#BCC99A
+32,35′′,f,Pale Olivine,#D1D9BC
+32,35′′,i,French Green,#5B8E71
+32,35′′,k,Light Danube Green,#457462
+32,35′′,m,Danube Green,#47654F
+32,35′′,—,Deep Malachite Green,#73A182
+33,37′′,b,Rejane Green,#A0B893
+33,37′′,d,Deep Lichen Green,#B7C3A6
+33,37′′,f,Lichen Green,#C2D8C9
+33,37′′,i,Jasper Green,#4E8075
+33,37′′,k,Nickel Green,#506A59
+33,37′′,m,Dusky Green,#43594E
+33,37′′,—,Montpellier Green,#649688
+33,39′′,b,Deep Glaucous-Green,#9AB69B
+33,39′′,d,Glaucous-Green,#BCCBB7
+33,39′′,f,Pale Glaucous-Green,#D6DDCC
+33,39′′,i,Porcelain Green,#4F8582
+33,39′′,k,Dark Porcelain Green,#4D6F62
+33,39′′,m,Dusky Blue-Green,#455E57
+33,39′′,—,Light Porcelain Green,#5F9288
+33,41′′,b,Niagara Green,#93B6A6
+33,41′′,d,Light Niagara Green,#ACC5B7
+33,41′′,f,Pale Niagara Green,#C8D6C6
+33,41′′,i,Terre Verte,#548478
+33,41′′,k,Dark Terre Verte,#486C62
+33,41′′,m,Dusky Bluish Green,#3D5A57
+33,41′′,—,Light Terre Verte,#5C928D
+34,43′′,b,Glaucous-Blue,#81A6AA
+34,43′′,d,Light Glaucous-Blue,#A2BDBD
+34,43′′,f,Pale Glaucous-Blue,#BCCCCC
+34,43′′,i,Gobelin Blue,#5C8186
+34,43′′,k,Dark Gobelin Blue,#466C6B
+34,43′′,m,Dusky Green-Blue 2,#28575C
+34,43′′,—,Porcelain Blue,#6A949C
+34,45′′,b,Alice Blue,#83A1B2
+34,45′′,d,Light Alice Blue,#A2B5C1
+34,45′′,f,Sky Gray,#B9C4CF
+34,45′′,i,Deep Orient Blue,#638195
+34,45′′,k,Dark Orient Blue,#436677
+34,45′′,m,Dusky Orient Blue,#2E5967
+34,45′′,—,Orient Blue,#6489A5
+34,47′′,b,Columbia Blue,#839CB4
+34,47′′,d,Light Columbia Blue,#97ABC0
+34,47′′,f,Burn Blue,#B0BACB
+34,47′′,i,Tyrian Blue,#647B96
+34,47′′,k,Dark Tyrian Blue,#4A647F
+34,47′′,m,Indigo Blue,#3E586C
+34,47′′,—,Light Tyrian Blue,#6B8199
+35,49′′,b,Light Windsor Blue,#798EB1
+35,49′′,d,Pale Windsor Blue,#9FADC4
+35,49′′,f,Pearl Blue,#BFC1CD
+35,49′′,i,Windsor Blue,#667399
+35,49′′,k,Acetin Blue,#4E5D7B
+35,49′′,m,Nigrosin Blue,#445067
+35,49′′,—,Clear Windsor Blue,#63779E
+35,51′′,b,Grayish Blue-Violet 2,#8797BA
+35,51′′,d,Light Grayish Blue-Violet,#A9B4CC
+35,51′′,f,Pale Grayish Blue-Violet,#C2C0CF
+35,51′′,i,Deep Dull Bluish Violet 2,#676D90
+35,51′′,k,Dark Dull Bluish Violet 2,#555C75
+35,51′′,m,Diamin-Azo Blue,#484D62
+35,51′′,—,Dull Bluish Violet 2,#6E739D
+35,53′′,b,Deep Aniline Lilac,#919DC3
+35,53′′,d,Aniline Lilac,#AFB0C8
+35,53′′,f,Pale Aniline Lilac,#C9C2CE
+35,53′′,i,Deep Dull Violet-Blue,#6D6B8D
+35,53′′,k,Dark Dull Violet-Blue,#5B5870
+35,53′′,m,Dusky Dull Violet-Blue,#4C4B5E
+35,53′′,—,Dull Violet-Blue,#77749E
+36,55′′,b,Ontario Violet,#9199C1
+36,55′′,d,Verbena Violet,#A9A7C4
+36,55′′,f,Pale Verbena Violet,#CEC9D8
+36,55′′,i,Dull Blue-Violet 2,#6A617F
+36,55′′,k,Yvette Violet,#59516A
+36,55′′,m,Dark Yvette Violet,#474754
+36,55′′,—,Vanderpoel's Violet,#7A719A
+36,57′′,b,Light Dull Bluish Violet,#9D9BBD
+36,57′′,d,Bluish Lavender,#ABA2C5
+36,57′′,f,Pale Bluish Lavender,#D4CBD7
+36,57′′,i,Deep Dull Bluish Violet 3,#6D6080
+36,57′′,k,Dark Dull Bluish Violet 3,#62536F
+36,57′′,m,Dusky Dull Violet 1,#4C4659
+36,57′′,—,Dull Bluish Violet 3,#83749B
+36,59′′,b,Light Hyssop Violet,#9E91B6
+36,59′′,d,Deep Lavender,#BAA9C4
+36,59′′,f,Lavender,#D7CAD4
+36,59′′,i,Deep Hyssop Violet,#796583
+36,59′′,k,Dark Hyssop Violet,#69556C
+36,59′′,m,Dusky Dull Violet 2,#504651
+36,59′′,—,Hyssop Violet,#867093
+37,61′′,b,Lobelia Violet,#9F8DA9
+37,61′′,d,Light Lobelia Violet,#B29DBA
+37,61′′,f,Pale Lobelia Violet,#D2C3CC
+37,61′′,i,Livid Violet,#7B5E79
+37,61′′,k,Naphthalene Violet,#6E5260
+37,61′′,m,Dark Naphthalene Violet,#554149
+37,61′′,—,Saccardo's Violet,#8C739A
+37,63′′,b,Ageratum Violet,#A188A2
+37,63′′,d,Hay's Lilac,#B398B7
+37,63′′,f,Pale Lilac,#D8C5D0
+37,63′′,i,Livid Purple,#86617B
+37,63′′,k,Deep Livid Purple,#7A5261
+37,63′′,m,Dark Livid Purple,#5D424A
+37,63′′,—,Aconite Violet,#8B678F
+37,65′′,b,Argyle Purple,#AF859D
+37,65′′,d,Purplish Lilac,#C3A1B3
+37,65′′,f,Light Pinkish Lilac,#E1C8CC
+37,65′′,i,Light Perilla Purple,#95657B
+37,65′′,k,Perilla Purple,#794D58
+37,65′′,m,Dark Perilla Purple,#654044
+37,65′′,—,Bishop's Purple,#9B688B
+38,67′′,b,Tourmaline Pink,#C18095
+38,67′′,d,Laelia Pink,#D09AAA
+38,67′′,f,Pale Laelia Pink,#DBBDC4
+38,67′′,i,Vinaceous-Purple 1,#93606E
+38,67′′,k,Dark Vinaceous-Purple,#7B4B51
+38,67′′,m,Indian Purple,#644342
+38,67′′,—,Eupatorium Purple,#A87797
+38,69′′,b,Daphne Pink,#CE8697
+38,69′′,d,Persian Lilac,#D99AA9
+38,69′′,f,Pale Persian Lilac,#E4C0C9
+38,69′′,i,Vernonia Purple,#9A606B
+38,69′′,k,Corinthian Purple,#844F55
+38,69′′,m,Dark Corinthian Purple,#694747
+38,69′′,—,Daphne Red,#A6677F
+38,71′′,b,Rocellin Purple,#D2838F
+38,71′′,d,Rhodonite Pink,#DF9FA8
+38,71′′,f,Pale Rhodonite Pink,#EEC6CA
+38,71′′,i,Deep Hellebore Red,#9F5C66
+38,71′′,k,Neutral Red,#83484C
+38,71′′,m,Mars Violet,#664A48
+38,71′′,—,Hellebore Red,#B37988
+39,1′′′,b,Purplish Vinaceous,#BE8D8E
+39,1′′′,d,Light Purplish Vinaceous,#C4A3A6
+39,1′′′,f,Pale Purplish Vinaceous,#D0BAB5
+39,1′′′,i,Deep Livid Brown,#86615E
+39,1′′′,k,Dark Livid Brown,#6F5450
+39,1′′′,m,Warm Blackish Brown,#554A45
+39,1′′′,—,Livid Brown,#A47875
+39,5′′′,b,Brownish Vinaceous,#C28E88
+39,5′′′,d,Light Brownish Vinaceous,#CEB0AB
+39,5′′′,f,Pale Brownish Vinaceous,#DDC3BB
+39,5′′′,i,Vinaceous-Brown,#916A61
+39,5′′′,k,Dark Vinaceous-Brown,#735750
+39,5′′′,m,Seal Brown,#574C46
+39,5′′′,—,Deep Brownish Vinaceous,#B07C71
+39,9′′′,b,Light Russet-Vinaceous,#C4988B
+39,9′′′,d,Light Grayish Vinaceous,#CDB1A8
+39,9′′′,f,Pale Grayish Vinaceous,#DCC5B8
+39,9′′′,i,Sorghum Brown,#936E5F
+39,9′′′,k,Hay's Brown,#755B4E
+39,9′′′,m,Light Seal Brown,#554A42
+39,9′′′,—,Russet-Vinaceous,#B77E6C
+40,13′′′,b,Vinaceous-Fawn,#C09580
+40,13′′′,d,Light Vinaceous-Fawn,#D0B2A4
+40,13′′′,f,Pale Vinaceous-Fawn,#D1C2B3
+40,13′′′,i,Army Brown,#96705E
+40,13′′′,k,Natal Brown,#775E4B
+40,13′′′,m,Bone Brown,#594E45
+40,13′′′,—,Fawn Color,#B08669
+40,17′′′,b,Avellaneous,#C29E82
+40,17′′′,d,Vinaceous-Buff,#CEB29A
+40,17′′′,f,Tilleul Buff,#E4D1BD
+40,17′′′,i,Buffy Brown,#977D5D
+40,17′′′,k,Olive-Brown,#715F4A
+40,17′′′,m,Clove Brown,#5A5347
+40,17′′′,—,Wood Brown,#B2906E
+40,21′′′,b,Deep Olive-Buff,#C6B18A
+40,21′′′,d,Olive-Buff,#CFC2A1
+40,21′′′,f,Pale Olive-Buff,#DCD0B6
+40,21′′′,i,Citrine-Drab,#908260
+40,21′′′,k,Deep Olive,#726A51
+40,21′′′,m,Dark Olive,#565544
+40,21′′′,—,Dark Olive-Buff,#B69F67
+41,25′′′,b,Light Grape Green,#A4A67D
+41,25′′′,d,Water Green,#C1C6A0
+41,25′′′,f,Yellowish Glaucous,#C7C8AF
+41,25′′′,i,Deep Grape Green,#888C65
+41,25′′′,k,Lincoln Green,#656D4F
+41,25′′′,m,Dusky Olive-Green,#4C5846
+41,25′′′,—,Grape Green,#A2A161
+41,29′′′,b,Mytho Green,#9CAD8B
+41,29′′′,d,Corydalis Green,#BAC4A6
+41,29′′′,f,Glaucous,#C7D8BC
+41,29′′′,i,Pois Green,#828B68
+41,29′′′,k,Leaf Green,#607059
+41,29′′′,m,Dusky Yellowish Green,#435948
+41,29′′′,—,Asphodel Green,#90A16F
+41,33′′′,b,Dark Greenish Glaucous,#9AB191
+41,33′′′,d,Deep Greenish Glaucous,#A8C7AE
+41,33′′′,f,Greenish Glaucous,#BECCB5
+41,33′′′,i,American Green,#6F8D72
+41,33′′′,k,Dark American Green,#4E6D5A
+41,33′′′,m,Dull Blackish Green,#3B5549
+41,33′′′,—,Pistachio Green,#7A9B7C
+42,37′′′,b,Dark Bluish Glaucous,#90AC9A
+42,37′′′,d,Deep Bluish Glaucous,#A4C4BB
+42,37′′′,f,Bluish Glaucous,#B1CAC2
+42,37′′′,i,Russian Green,#69806C
+42,37′′′,k,Dark Russian Green,#41685E
+42,37′′′,m,Dusky Dull Green,#2F504B
+42,37′′′,—,Stone Green,#689176
+42,41′′′,b,Greenish Glaucous-Blue,#93ADA6
+42,41′′′,d,Light Dull Glaucous-Blue,#93B9BB
+42,41′′′,f,Pale Dull Glaucous-Blue,#B6CCCA
+42,41′′′,i,Deep Bluish Gray-Green,#64807C
+42,41′′′,k,Dark Bluish Gray-Green,#3D6769
+42,41′′′,m,Dusky Dull Bluish Green,#2A5256
+42,41′′′,—,Bluish Gray-Green,#779A93
+42,45′′′,b,Cadet Gray,#8CA0AB
+42,45′′′,d,Russian Blue,#97B0B9
+42,45′′′,f,Pale Russian Blue,#B5C6CA
+42,45′′′,i,Delft Blue,#5E7A8A
+42,45′′′,k,Deep Delft Blue,#345C6A
+42,45′′′,m,Dark Delft Blue,#315159
+42,45′′′,—,Parula Blue,#6E90A1
+43,49′′′,b,Dutch Blue,#8D99AB
+43,49′′′,d,Endive Blue,#A4AAB6
+43,49′′′,f,Lavender-Gray,#B3B8C1
+43,49′′′,i,Slate-Blue,#637284
+43,49′′′,k,Deep Slate-Blue,#485B6C
+43,49′′′,m,Dusky Slate-Blue,#334953
+43,49′′′,—,Deep Dutch Blue,#77879C
+43,53′′′,b,Dark Plumbago Blue,#9194AE
+43,53′′′,d,Deep Plumbago Blue,#A7A7BB
+43,53′′′,f,Plumbago Blue,#BBBBC6
+43,53′′′,i,Deep Madder Blue,#646D80
+43,53′′′,k,Dark Madder Blue,#525C6A
+43,53′′′,m,Dusky Violet-Blue 2,#384450
+43,53′′′,—,Madder Blue,#787D95
+43,57′′′,b,Dark Grayish Lavender,#9694AE
+43,57′′′,d,Deep Grayish Lavender,#ABA3B4
+43,57′′′,f,Grayish Lavender,#BCB6BE
+43,57′′′,i,Slate-Violet 1,#616173
+43,57′′′,k,Dark Slate-Violet 1,#575763
+43,57′′′,m,Dusky Slate-Violet,#43484C
+43,57′′′,—,Ramier Blue,#7A7C8E
+44,61′′′,b,Dark Lavender,#9A89A0
+44,61′′′,d,Deep Dull Lavender,#AC9CAD
+44,61′′′,f,Dull Lavender,#C5B3BD
+44,61′′′,i,Deep Slate-Violet,#685D6F
+44,61′′′,k,Dark Slate-Violet 2,#56515D
+44,61′′′,m,Dull Violet-Black 1,#44454C
+44,61′′′,—,Slate-Violet 2,#7D7183
+44,65′′′,b,Light Vinaceous-Purple,#A28497
+44,65′′′,d,Deep Vinaceous-Lavender,#B5A1B0
+44,65′′′,f,Vinaceous-Lavender,#CCBAC1
+44,65′′′,i,Slate-Purple,#786070
+44,65′′′,k,Dark Slate-Purple,#63565E
+44,65′′′,m,Raisin Black,#484447
+44,65′′′,—,Vinaceous-Purple 2,#887082
+44,69′′′,b,Vinaceous-Lilac,#B58A96
+44,69′′′,d,Light Vinaceous-Lilac,#C3A2A8
+44,69′′′,f,Pale Vinaceous-Lilac,#DBC5C8
+44,69′′′,i,Dull Indian Purple,#7F616A
+44,69′′′,k,Anthracene Purple,#604D51
+44,69′′′,m,Taupe Brown,#4E4242
+44,69′′′,—,Deep Purplish Vinaceous,#8F676E
+45,1′′′′,b,Light Purple-Drab,#9D8A88
+45,1′′′′,d,Pale Purple-Drab,#B3A29E
+45,1′′′′,f,Pallid Purple-Drab,#C5BDB8
+45,1′′′′,i,Dark Purple-Drab,#6E5E59
+45,1′′′′,k,Dusky Brown,#58514C
+45,1′′′′,m,Blackish Brown 1,#434641
+45,1′′′′,—,Purple-Drab,#927A79
+45,5′′′′,b,Light Vinaceous-Drab,#A18E86
+45,5′′′′,d,Pale Vinaceous-Drab,#BAA8A0
+45,5′′′′,f,Pallid Vinaceous-Drab,#CDC2BA
+45,5′′′′,i,Dark Vinaceous-Drab,#76665E
+45,5′′′′,k,Dark Grayish Brown,#625E57
+45,5′′′′,m,Blackish Brown 2,#464943
+45,5′′′′,—,Vinaceous-Drab,#957B74
+45,9′′′′,b,Light Brownish Drab,#A28E85
+45,9′′′′,d,Pale Brownish Drab,#BAABA3
+45,9′′′′,f,Pallid Brownish Drab,#CCC2B7
+45,9′′′′,i,Deep Brownish Drab,#7C6B5F
+45,9′′′′,k,Dusky Drab,#625B51
+45,9′′′′,m,Blackish Brown 3,#4A4E47
+45,9′′′′,—,Brownish Drab,#947D71
+46,13′′′′,b,Light Cinnamon-Drab,#AF9685
+46,13′′′′,d,Ecru-Drab,#B8A89D
+46,13′′′′,f,Pale Ecru-Drab,#C2B7AD
+46,13′′′′,i,Benzo Brown,#817164
+46,13′′′′,k,Fuscous,#5C584A
+46,13′′′′,m,Fuscous-Black,#464A42
+46,13′′′′,—,Cinnamon-Drab,#A38875
+46,17′′′′,b,Light Drab,#AC9880
+46,17′′′′,d,Drab-Gray,#BBAC99
+46,17′′′′,f,Pale Drab-Gray,#C3BCB2
+46,17′′′′,i,Hair Brown,#7E7565
+46,17′′′′,k,Chaetura Drab,#58584B
+46,17′′′′,m,Chaetura Black,#454A42
+46,17′′′′,—,Drab,#9B8872
+46,21′′′′,b,Light Grayish Olive,#9B9682
+46,21′′′′,d,Smoke Gray,#B0A896
+46,21′′′′,f,Pale Smoke Gray,#BFB9AC
+46,21′′′′,i,Deep Grayish Olive,#7C7965
+46,21′′′′,k,Dark Grayish Olive,#585D4F
+46,21′′′′,m,Olivaceous Black 1,#474D40
+46,21′′′′,—,Grayish Olive,#8D866C
+47,25′′′′,b,Tea Green,#9EA185
+47,25′′′′,d,Mineral Gray,#AEB1A3
+47,25′′′′,f,Light Mineral Gray,#B9BCB0
+47,25′′′′,i,Andover Green,#717960
+47,25′′′′,k,Dark Ivy Green,#545D47
+47,25′′′′,m,Olivaceous Black 2,#424D41
+47,25′′′′,—,Vetiver Green,#989973
+47,29′′′′,b,Pea Green,#92A287
+47,29′′′′,d,Gnaphalium Green,#9DAC9C
+47,29′′′′,f,Court Gray,#B1BBB0
+47,29′′′′,i,Slate-Olive,#657465
+47,29′′′′,k,Deep Slate-Olive,#515F52
+47,29′′′′,m,Dull Greenish Black 1,#3D4E46
+47,29′′′′,—,Sage Green,#80967B
+47,33′′′′,b,Celandine Green,#8AA18C
+47,33′′′′,d,Light Celandine Green,#97AAA3
+47,33′′′′,f,Puritan Gray,#ABB6AF
+47,33′′′′,i,Lily Green,#5A736C
+47,33′′′′,k,Deep Slate-Green,#475A51
+47,33′′′′,m,Dull Greenish Black 2,#3A4C45
+47,33′′′′,—,Artemisia Green,#778F83
+48,37′′′′,b,Dark Glaucous-Gray,#7B968E
+48,37′′′′,d,Deep Glaucous-Gray,#8BA09F
+48,37′′′′,f,Glaucous-Gray,#AAB5B2
+48,37′′′′,i,Deep Grayish Blue-Green,#5F7672
+48,37′′′′,k,Dark Grayish Blue-Green,#5B7079
+48,37′′′′,m,Greenish Slate-Black,#324947
+48,37′′′′,—,Grayish Blue-Green,#6E8A87
+48,41′′′′,b,Medici Blue,#74908F
+48,41′′′′,d,Light Medici Blue,#8BA1A4
+48,41′′′′,f,Pale Medici Blue,#A5B0B0
+48,41′′′′,i,Dark Medici Blue,#5A7677
+48,41′′′′,k,Saccardo's Slate,#3D585D
+48,41′′′′,m,Dull Blue-Green Black,#2C474A
+48,41′′′′,—,Deep Medici Blue,#6C8484
+48,45′′′′,b,Deep Green-Blue Gray,#748C90
+48,45′′′′,d,Clear Green-Blue Gray,#8DA0A3
+48,45′′′′,f,Pale Green-Blue Gray,#A8B2B4
+48,45′′′′,i,Green-Blue Slate,#5B7079
+48,45′′′′,k,Dark Green-Blue Slate,#2F4F57
+48,45′′′′,m,Bluish Slate-Black,#2F4649
+48,45′′′′,—,Dark Green-Blue Gray,#697E84
+49,49′′′′,b,Clear Payne's Gray,#778890
+49,49′′′′,d,Light Payne's Gray,#909BA1
+49,49′′′′,f,Pale Payne's Gray,#9FA8AE
+49,49′′′′,i,Deep Payne's Gray,#5C6D73
+49,49′′′′,k,Dark Payne's Gray,#3D525B
+49,49′′′′,m,Bluish Black,#31474C
+49,49′′′′,—,Payne's Gray,#707D88
+49,53′′′′,b,Violet-Plumbeous,#838A98
+49,53′′′′,d,Light Violet-Plumbeous,#979EA4
+49,53′′′′,f,Pale Violet-Plumbeous,#B3B5B9
+49,53′′′′,i,Violet-Slate,#5F686F
+49,53′′′′,k,Dark Violet-Slate,#47545D
+49,53′′′′,m,Dull Violet-Black 2,#36454C
+49,53′′′′,—,Deep Violet-Plumbeous,#777F8B
+49,57′′′′,b,Light Varley's Gray,#81848B
+49,57′′′′,d,Pale Varley's Gray,#98999F
+49,57′′′′,f,Rood's Lavender,#A8A8AC
+49,57′′′′,i,Deep Varley's Gray,#63696F
+49,57′′′′,k,Dark Varley's Gray,#485159
+49,57′′′′,m,Blue-Violet Black,#3D484B
+49,57′′′′,—,Varley's Gray,#747985
+50,61′′′′,b,Deep Plumbago Gray,#86868E
+50,61′′′′,d,Plumbago Gray,#98959D
+50,61′′′′,f,Light Plumbago Gray,#ACA8AE
+50,61′′′′,i,Plumbago Slate,#63656D
+50,61′′′′,k,Dark Plumbago Slate,#494E54
+50,61′′′′,m,Dull Violet-Black 3,#3E4545
+50,61′′′′,—,Dark Plumbago Gray,#787A87
+50,65′′′′,b,Deep Heliotrope Gray,#8D8791
+50,65′′′′,d,Heliotrope-Gray,#9F99A1
+50,65′′′′,f,Light Heliotrope-Gray,#B3A9AE
+50,65′′′′,i,Heliotrope-Slate,#625F67
+50,65′′′′,k,Dark Heliotrope Slate,#505255
+50,65′′′′,m,Dull Purplish Black,#3F4241
+50,65′′′′,—,Dark Heliotrope Gray,#7F777D
+50,69′′′′,b,Deep Vinaceous-Gray,#968A8E
+50,69′′′′,d,Vinaceous-Gray,#A89BA0
+50,69′′′′,f,Light Vinaceous-Gray,#C6B6B9
+50,69′′′′,i,Vinaceous-Slate,#655E60
+50,69′′′′,k,Deep Slaty Brown,#525152
+50,69′′′′,m,Aniline Black,#42403D
+50,69′′′′,—,Dark Vinaceous-Gray,#83787A
+51,15′′′′′,b,Light Mouse Gray,#96928A
+51,15′′′′′,d,Pale Mouse Gray,#A9A49A
+51,15′′′′′,f,Pallid Mouse Gray,#B9B4A7
+51,15′′′′′,i,Deep Mouse Gray,#686B61
+51,15′′′′′,k,Dark Mouse Gray,#505550
+51,15′′′′′,m,Blackish Mouse Gray,#505550
+51,15′′′′′,—,Mouse Gray,#837E70
+51,1′′′′′,b,Light Quaker Drab,#898784
+51,1′′′′′,d,Pale Quaker Drab,#9E9A95
+51,1′′′′′,f,Pallid Quaker Drab,#AFA89D
+51,1′′′′′,i,Deep Quaker Drab,#6F7068
+51,1′′′′′,k,Dark Quaker Drab,#505550
+51,1′′′′′,m,Sooty Black,#505550
+51,1′′′′′,—,Quaker Drab,#858078
+51,23′′′′′,b,Olive-Gray,#939485
+51,23′′′′′,d,Light Olive-Gray,#A5A495
+51,23′′′′′,f,Pale Olive-Gray,#B8B4A4
+51,23′′′′′,i,Dark Olive-Gray,#676C5C
+51,23′′′′′,k,Iron Gray,#505550
+51,23′′′′′,m,Olivaceous Black 3,#505550
+51,23′′′′′,—,Deep Olive-Gray,#8A8B79
+52,35′′′′′,b,Hathi Gray,#8F9891
+52,35′′′′′,d,Dawn Gray,#9FA49B
+52,35′′′′′,f,Pearl Gray,#B1B0A3
+52,35′′′′′,i,Castor Gray,#5F6E66
+52,35′′′′′,k,Dusky Green-Gray,#475650
+52,35′′′′′,m,Blackish Green-Gray,#354541
+52,35′′′′′,—,Storm Gray,#838D7F
+52,49′′′′′,b,Plumbeous,#8B9298
+52,49′′′′′,d,Cinereous,#AAACAB
+52,49′′′′′,f,French Gray,#B6B5B0
+52,49′′′′′,i,Dark Plumbeous,#5E6A6C
+52,49′′′′′,k,Blackish Plumbeous,#455254
+52,49′′′′′,m,Plumbeous-Black,#394647
+52,49′′′′′,—,Deep Plumbeous,#80868B
+52,59′′′′′,b,Light Violet-Gray,#8B8E8F
+52,59′′′′′,d,Pale Violet-Gray,#A5A4A4
+52,59′′′′′,f,Lilac-Gray,#BEBBB7
+52,59′′′′′,i,Deep Violet-Gray,#60676A
+52,59′′′′′,k,Dark Violet-Gray,#4C5357
+52,59′′′′′,m,Blackish Violet-Gray,#3E4746
+52,59′′′′′,—,Violet-Gray,#7A7D80
+53,67′′′′′,b,Light Purplish Gray,#86837F
+53,67′′′′′,d,Pale Purplish Gray,#9D9A95
+53,67′′′′′,f,Pallid Purplish Gray,#BBB6AD
+53,67′′′′′,i,Deep Purplish Gray,#676B68
+53,67′′′′′,k,Dark Purplish Gray,#525A59
+53,67′′′′′,m,Dusky Purplish Gray,#3D4543
+53,67′′′′′,—,Purplish Gray,#797674
+53,73,-1,Black,#323F39
+53,73,-10,White,#FAF5EA
+53,73,b,Light Neutral Gray,#939691
+53,73,d,Pale Neutral Gray,#A2A29A
+53,73,f,Pallid Neutral Gray,#BBB8AE
+53,73,i,Deep Neutral Gray,#626863
+53,73,k,Dark Neutral Gray,#4C5751
+53,73,m,Dusky Neutral Gray,#3C4945
+53,73,—,Neutral Gray,#84847E
+53,75,-10,Pale Gull Gray,#C4BFB1
+53,75,-2,Slate-Black,#333F3A
+53,75,-3,Blackish Slate,#404C49
+53,75,-4,Slate Color,#4F5B5D
+53,75,-5,Slate-Gray,#687372
+53,75,-6,Dark Gull Gray,#808582
+53,75,-7,Deep Gull Gray,#8B8F8B
+53,75,-8,Gull Gray,#A5A59E
+53,75,-9,Light Gull Gray,#B0AFA6
