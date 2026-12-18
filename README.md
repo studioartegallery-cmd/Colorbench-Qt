@@ -115,8 +115,7 @@ The suite (about 1,200 tests, around four minutes) runs without a display. Appli
 ## Credits
 
 * **Concept and creator:** Enrico Malatesta
-* **Version 1 code:** ChatGPT
-* **Version 2 code:** Anthropic Claude
+* **Code assistance:**  Claude by Anthropic
 
 ## Licence
 
