@@ -105,8 +105,8 @@ A new installation has no library yet, so the first start asks one question:
 * **Copy my library from …** – offered when ColorBench finds an existing library in its own folder or in a sibling folder
   named `Code`. You can also point it at any other folder that contains a
   `colorbench.db`.
-* **Start with a new library** – creates an empty library containing the Golden Heavy Body catalog (128 colors). See
-  [the manual](MANUAL.md#14-adding-more-paint-catalogs) for the other catalogs.
+* **Start with a new library** – creates a library with every included paint catalog (864 colors) and no projects or
+  recipes of your own. See [the manual](MANUAL.md#14-adding-more-paint-catalogs).
 
 Copying is **always a copy**. The original database and pictures are opened read-only and are never changed, moved or
 deleted, so the old version keeps working exactly as it did. If anything goes wrong part-way, what was written is removed
@@ -210,7 +210,7 @@ photos and cards.
 prints, for a healthy installation:
 
 ```
-ColorBench 5.16 environment OK; library folder: /home/you/.local/share/colorbench; Admin page: True
+ColorBench 5.17 environment OK; library folder: /home/you/.local/share/colorbench; Admin page: True
 ```
 
 If a library is missing it names it (for example *"ColorBench is missing: mixbox — run packaging/linux/install.sh"*).

@@ -30,6 +30,7 @@ docs/       these notes and the manual's pictures
 |---|---|
 | `paths`, `logs`, `version` | where data lives (XDG or `COLORBENCH_DATA`), rotating log, version and debug flag |
 | `schema`, `catalog` | create and migrate the database, seed Golden Heavy Body, register brands/mediums/presets |
+| `new_library` | a first start: a new library with every included catalog |
 | `database`, `backups`, `housekeeping` | connections (always closed, commit/rollback), verified backups with retention, temp-file and activity-log cleanup |
 | `data_migration` | copy an existing library into the data folder without touching the source |
 | `colors`, `color_edit`, `library`, `palette`, `search`, `references`, `renumber` | the color table: create, edit, delete, filter, Palette, search, number remapping |

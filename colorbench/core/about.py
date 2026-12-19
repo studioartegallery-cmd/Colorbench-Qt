@@ -1,4 +1,4 @@
-# rev 1.3
+# rev 1.4
 """
 colorbench/core/about.py
 
@@ -26,8 +26,6 @@ LICENSE_TEXT = ("ColorBench is released under the MIT License: anyone may use, c
                 "copyright and license notice stay with it. The Mixbox mixing engine (CC BY-NC, non-commercial) and the "
                 "paint and reference color data keep their own terms.")
 
-# One-time import scripts that are not part of the running program.
-ROOT_PY_EXCLUSIONS = {"import_golden_lines.py", "import_liquitex_lines.py", "import_winton_oil.py", "import_daniel_smith_lines.py"}
 _REVISION_PATTERN = re.compile(r"rev\s+([0-9]+(?:\.[0-9]+)?)", re.IGNORECASE)
 
 
@@ -47,7 +45,7 @@ def tracked_sources(root):
     """(relative name, path) of every revisioned program file under root, sorted by name: the top-level .py/.sh files and
     everything in the colorbench package."""
     root = Path(root)
-    paths = [p for p in root.glob("*.py") if p.name not in ROOT_PY_EXCLUSIONS]
+    paths = [p for p in root.glob("*.py")]
     paths += root.glob("*.sh")
     paths += (root / "colorbench").rglob("*.py")
     paths = [p for p in paths if "__pycache__" not in p.parts]

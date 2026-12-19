@@ -1,6 +1,6 @@
 # ColorBench User Manual
 
-Version 5.16 · for the Qt desktop application on Linux
+Version 5.17 · for the Qt desktop application on Linux
 
 This manual explains what ColorBench is for, how its ideas fit together, how to use every page, and how to look after
 your data. If you only want to get started, read chapters 1 to 3, then jump to the worked examples in chapter 16.
@@ -95,7 +95,7 @@ example `1-9` (see section 3.3).
 
 Start ColorBench from your applications menu (or with `./run-colorbench.sh`). The first time, when no library exists,
 it asks whether to **copy an existing library** (found in its own folder or in a neighbouring folder called `Code`) or
-**start a new one**. Copying never changes the original. Details are in [INSTALL.md](INSTALL.md#31-first-start).
+**start a new one**, which holds every included paint catalog. Copying never changes the original. Details are in [INSTALL.md](INSTALL.md#31-first-start).
 
 Then the **Welcome screen** may appear (see 2.5). Close it and you are on the **Library** page.
 
@@ -970,9 +970,12 @@ touches a real photo, card or backup.
 
 ## 14. Adding more paint catalogs
 
-A **new library** contains one catalog, **Golden Heavy Body** (128 colors). The other included catalogs are loaded with
-small command-line tools in the project folder. Each is safe to run again: it skips colors already present (matched by
-name *and* brand), registers the brand and medium so they appear in Settings, and leaves everything else alone.
+A **new library** contains every included catalog, 864 colors in all. You have nothing to download or run.
+
+A library made by **version 5.16 or earlier** started with **Golden Heavy Body** (128 colors) only, and updating
+ColorBench does not add to it. The other catalogs are loaded with small command-line tools in the project folder. Each is
+safe to run again: it skips colors already present (matched by name *and* brand), registers the brand and medium so they
+appear in Settings, and leaves everything else alone.
 
 Quit ColorBench first (or at least make a backup), open a terminal in the project folder, and run these with the
 project's own Python (`.venv/bin/python`, made by the installer):

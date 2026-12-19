@@ -1,4 +1,4 @@
-# rev 1.0
+# rev 1.1
 """First start (ask where the library is), Stop ColorBench (--stop and the graceful quit) -- step 6."""
 import os
 import shutil
@@ -129,7 +129,7 @@ class MainFlowTests(unittest.TestCase):
         code, _ = self.run_main((True, None))
         self.assertEqual(code, 0)
         with closing(sqlite3.connect(self.data / "colorbench.db")) as c:
-            self.assertEqual(c.execute("SELECT COUNT(*) FROM colors").fetchone()[0], 128)
+            self.assertEqual(c.execute("SELECT COUNT(*) FROM colors").fetchone()[0], 864)
 
     def test_closing_the_question_quits_without_creating_a_library(self):
         code, _ = self.run_main((False, None))

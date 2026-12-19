@@ -1,4 +1,4 @@
-# rev 1.0
+# rev 1.1
 """colorbench.core.about and colorbench.core.welcome (Qt migration step 4r)."""
 import shutil
 import sqlite3
@@ -38,7 +38,7 @@ class RevisionTests(unittest.TestCase):
                      "import_golden_lines.py", "notes.txt", "tests/test_z.py", "static/x.js"):
             self.write(name, "# rev 1.0\n")
         names = [n for n, _ in about.tracked_sources(self.root)]
-        self.assertEqual(names, ["a.py", "b.py", "colorbench/__init__.py", "colorbench/core/x.py", "run.sh"])
+        self.assertEqual(names, ["a.py", "b.py", "colorbench/__init__.py", "colorbench/core/x.py", "import_golden_lines.py", "run.sh"])
 
     def test_file_revisions_pairs_each_with_its_revision(self):
         self.write("a.py", "# rev 3.1\n"); self.write("b.py", "nothing\n")

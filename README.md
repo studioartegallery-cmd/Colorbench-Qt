@@ -10,7 +10,7 @@ no network access.
 
 | | |
 |---|---|
-| **Version** | 5.16 |
+| **Version** | 5.17 |
 | **Platform** | Linux. Developed and tested on Fedora with Python 3.14; other distributions should work but have not been tried |
 | **Toolkit** | Python 3, Qt 6 through PySide6 |
 | **Data** | One SQLite file plus folders of pictures, in `~/.local/share/colorbench` |
@@ -40,8 +40,8 @@ no network access.
 | **Safety** | Verified automatic backup at every start, one-click manual backup and restore, an activity log you can export. A color in use cannot be deleted. |
 
 Paint catalogs included: Golden (Heavy Body, Fluid, High Flow, OPEN, SoFlat Matte), Liquitex (Basics, Basics Fluid,
-Heavy Body, Soft Body, Ink), Winsor & Newton Winton Oil and Daniel Smith Extra Fine Watercolors. See
-[the manual](MANUAL.md#14-adding-more-paint-catalogs) for how to load the ones that are not in a new library by default.
+Heavy Body, Soft Body, Ink), Winsor & Newton Winton Oil and Daniel Smith Extra Fine Watercolors. A new
+library starts with all of them (864 colors).
 
 ## Quick start
 

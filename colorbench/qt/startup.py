@@ -1,4 +1,4 @@
-# rev 1.1
+# rev 1.2
 """
 colorbench/qt/startup.py
 
@@ -8,7 +8,7 @@ activity-log pruning. Runs only after the single-instance lock is held (see sing
 
 import logging
 
-from colorbench.core import database, housekeeping, logs, paths, schema, version
+from colorbench.core import database, housekeeping, logs, new_library, paths, schema, version
 
 logger = logging.getLogger(__name__)
 
@@ -20,7 +20,10 @@ def prepare(data_dir):
     log_path = logs.configure_logging(paths.folder(data_dir, "logs"))
     logger.info("ColorBench (Qt) starting; version %s; admin tools: %s", version.APP_VERSION, version.DEBUG_MODE)
     db_path = paths.db_path(data_dir)
-    schema.init_db(db_path, paths.folder(data_dir, "backups"))
+    if db_path.exists():
+        schema.init_db(db_path, paths.folder(data_dir, "backups"))
+    else:
+        new_library.create(db_path)
     housekeeping.sweep_app_folders(paths.folder(data_dir, "photos"), paths.folder(data_dir, "calibration"),
                                    paths.folder(data_dir, "backups"))
     with database.connection(db_path) as conn:
