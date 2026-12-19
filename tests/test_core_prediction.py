@@ -1,4 +1,4 @@
-# rev 1.2
+# rev 1.3
 """colorbench.core.prediction and the solver's progress/cancel hooks (Qt migration step 4g)."""
 import shutil
 import sqlite3
@@ -97,8 +97,8 @@ class RuleTests(Base):
     def test_an_empty_pool_explains_itself(self):
         with self.assertRaisesRegex(prediction.PredictionError, "nothing in the library to search yet"):
             self.suggest(brand="Nobody", basic_only=False)
-        with self.assertRaisesRegex(prediction.PredictionError, "nothing in your basic set to search yet"):
-            self.suggest(brand="Nobody", basic_only=True)
+        with self.assertRaisesRegex(prediction.PredictionError, "nothing in the library to search yet"):
+            self.suggest(brand="Nobody", basic_only=True)       # no Palette for it either, so the library was searched
 
     def test_medium_all_means_acrylic_and_oil_searches_oil(self):
         r = self.suggest(medium="all", basic_only=False)

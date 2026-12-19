@@ -1,4 +1,4 @@
-# rev 1.4
+# rev 1.5
 """
 colorbench/core/mixing.py
 
@@ -31,6 +31,7 @@ import mixbox
 import color_guess
 import mix_naming
 from solver import delta_e, delta_e_to_lab
+from colorbench.core import palette as core_palette
 from colorbench.core import calibration as core_calibration
 from colorbench.core import colors as core_colors
 from colorbench.core import projects as core_projects
@@ -399,6 +400,7 @@ def slot_choices(conn, medium, brand, basic_only=False, ignore_custom=False, tex
     Palette when `basic_only`, without custom/extracted colors when
     `ignore_custom`, matching `text` in name, brand or number. Ordered by family
     then name. Each: number, name, brand, family, hex_value."""
+    basic_only = core_palette.limit_to_palette(conn, basic_only, brand, medium, ignore_custom)
     rows = conn.execute(
         "SELECT number, name, brand, family, hex_value, medium, is_basic, is_custom_mix, is_extracted "
         "FROM colors WHERE in_brand_library = 1 ORDER BY family, name").fetchall()

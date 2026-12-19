@@ -1,4 +1,4 @@
-# rev 1.0
+# rev 1.1
 """Palette extraction on the Projects page: the dialogs, the worker threads and the Extracted Palette
 panel (Qt migration step 4m)."""
 import json
@@ -254,7 +254,7 @@ class RunTests(Base):
 
     def test_a_swatch_with_no_recipe_says_so(self):
         pid = self.make()
-        self.sql("UPDATE settings SET prediction_pool = 'basic'")          # the fixture's Palette is empty
+        self.sql("UPDATE colors SET in_brand_library = 0")                 # nothing left to mix from
         p = self.page()
         self.extract(p, pid)
         self.assertTrue(all(c.recipe_label.text() == "No recipe could be predicted for this swatch." for c in p.extracted.cards))
@@ -531,13 +531,12 @@ class PanelTests(Base):
 
     def test_palette_only_limits_the_recipes_of_added_colors(self):
         pid, p = self.staged()
-        self.sql("UPDATE settings SET prediction_pool = 'basic'")          # nothing in the Palette to mix from
+        self.sql("UPDATE settings SET prediction_pool = 'basic'")          # an empty Palette: the library serves
         p.refresh()
         p.extracted.select_all_button.click()
         p.extracted.add_button.click()
         p.wait_for_work()
-        # Each color added joins the Palette and can then serve the next one, so only the first goes without.
-        self.assertEqual(p.message.text(), "4 new, 0 already in your library, 3 recipe cards predicted.")
+        self.assertEqual(p.message.text(), "4 new, 0 already in your library, 4 recipe cards predicted.")
         self.assertEqual(self.sql("SELECT COUNT(*) FROM colors WHERE is_extracted = 1 AND is_basic = 1"), [(4,)])
 
     def test_the_ignore_custom_checkbox_reaches_the_recipe_of_added_colors(self):

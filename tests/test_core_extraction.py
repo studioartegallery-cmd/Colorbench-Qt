@@ -1,4 +1,4 @@
-# rev 1.1
+# rev 1.2
 """colorbench.core.extraction and images.to_srgb (Qt migration step 4m)."""
 import io
 import json
@@ -305,8 +305,12 @@ class RunTests(Base):
         res = self.stage(np.full((20, 20, 3), (53, 52, 99)), ignore_custom=True)
         used = {i["number"] for i in res["swatches"][0]["recipe"]}
         self.assertLessEqual(used, {"1-9"})
+        self.sql("UPDATE colors SET is_custom_mix = 0 WHERE brand = ?", BRAND)
         res = self.stage(np.full((20, 20, 3), (53, 52, 99)), confirm=True, basic_only=True)
-        self.assertIsNone(res["swatches"][0]["recipe"], "no Palette colors: no recipe, and that is not an error")
+        self.assertIsNotNone(res["swatches"][0]["recipe"], "an empty Palette: the whole library is searched")
+        self.sql("UPDATE colors SET is_basic = 1 WHERE number = '1-2'")
+        res = self.stage(np.full((20, 20, 3), (53, 52, 99)), confirm=True, basic_only=True)
+        self.assertEqual({i["number"] for i in res["swatches"][0]["recipe"]}, {"1-2"}, "a Palette with a paint is kept to")
 
     def test_nearest_library_color_stays_in_the_projects_brand(self):
         with database.connection(self.db) as conn:
@@ -439,7 +443,8 @@ class CommitTests(Base):
 
     def test_a_recipe_that_cannot_be_found_is_counted_not_fatal(self):
         self.stage()
-        res = self.commit(self.swatch_ids()[:1], basic_only=True)       # the fixture's Palette is empty
+        self.sql("UPDATE colors SET in_brand_library = 0")               # nothing left to mix from
+        res = self.commit(self.swatch_ids()[:1], basic_only=True)
         self.assertEqual((res["created_new"], res["cards_created"], res["cards_skipped"]), (1, 0, 1))
         self.assertEqual(self.sql("SELECT COUNT(*) FROM project_colors")[0][0], 1, "the color is still created and linked")
         self.assertEqual(self.sql("SELECT COUNT(*) FROM recipes")[0][0], 0)

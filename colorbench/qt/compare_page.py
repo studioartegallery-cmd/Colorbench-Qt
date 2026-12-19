@@ -1,4 +1,4 @@
-# rev 1.1
+# rev 1.2
 """
 colorbench/qt/compare_page.py
 
@@ -17,6 +17,7 @@ from PySide6.QtWidgets import (
     QVBoxLayout, QWidget,
 )
 
+from colorbench.core import palette as core_palette
 from colorbench.core import compare as core_compare
 from colorbench.core import database, settings as core_settings
 from colorbench.qt import gamut
@@ -190,10 +191,10 @@ class ComparePage(QWidget):
                     brand = library.read_context(conn)[1]
                     self.context.state.compare_brand = "" if not brand or brand == "All" else brand
                 slots = core_compare.get_slots(conn)
+                pool = core_palette.pool_label(conn, s["prediction_pool"], palette_name="Basic set only")
         except sqlite3.Error as exc:
             self.subtitle.setText(f"Could not read the database: {exc}")
             return
-        pool = "Basic set only" if self.basic_only else "Whole library"
         self.subtitle.setText("Compare any two colors across brands, mediums, library colors, custom colors, extracted colors "
                               f"or direct hex values.   Global color pool: {pool}")
         for i, key in enumerate(("slot1", "slot2")):

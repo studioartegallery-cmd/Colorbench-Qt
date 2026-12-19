@@ -1,4 +1,4 @@
-# rev 1.0
+# rev 1.1
 """
 colorbench/core/harmony.py
 
@@ -30,6 +30,7 @@ from color_guess import (
     hex_to_lab, hex_to_lch, lab_to_hex, lab_to_munsell, munsell_hue_angle, munsell_theoretical_lab,
     parse_munsell_value_chroma,
 )
+from colorbench.core import palette as core_palette
 from colorbench.core import colors as core_colors
 from colorbench.core import mixing
 from colorbench.core import projects as core_projects
@@ -98,6 +99,7 @@ def candidates(conn, brand, exclude_number, hue_mode, basic_only):
         FROM colors c
         WHERE c.number != ? AND c.in_brand_library = 1 AND c.brand = ?
     """, (exclude_number, brand)).fetchall()
+    basic_only = core_palette.limit_to_palette(conn, basic_only, brand, exclude_number=exclude_number)
     pool = []
     for r in rows:
         if basic_only and not r["is_basic"]:
@@ -270,6 +272,7 @@ def compute(conn, number, scheme, hue_mode="pure", basic_only=False, mono_percen
 def origin_choices(conn, brand, basic_only=False, family="", text=""):
     """The colors Harmony's picker offers: library colors of the working Brand (any medium),
     the Palette only when asked, by family then name."""
+    basic_only = core_palette.limit_to_palette(conn, basic_only, brand)
     needle = (text or "").strip().lower()
     out = []
     for r in conn.execute("SELECT number, name, brand, family, hex_value, is_basic FROM colors "

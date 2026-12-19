@@ -1,9 +1,10 @@
-# rev 1.18
+# rev 1.19
 """colorbench/core/version.py -- the application release shown on cards, PDFs and the About page, and the
 developer switch for the Admin page.
 
 Raise APP_VERSION whenever the application changes (once per batch of changes).
 
+  5.18 "Only my Palette" searches the whole library while the Palette has nothing for that brand and medium
   5.17 A new library starts with every included paint catalog, not only Golden Heavy Body
   5.16 Prepare batch on the Mixer, Prediction and the Color Card: the grams of each paint for a chosen weight
   5.15 The Tutorial's About and Settings pictures show this program, not the old one
@@ -30,7 +31,7 @@ Raise APP_VERSION whenever the application changes (once per batch of changes).
 
 import os
 
-APP_VERSION = "5.17"
+APP_VERSION = "5.18"
 
 # Dev-only Admin page gate. Ordinary launches keep Admin unavailable; developers opt in with COLORBENCH_DEBUG=1.
 # Values other than the documented "1" stay off.

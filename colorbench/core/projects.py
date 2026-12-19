@@ -1,4 +1,4 @@
-# rev 1.2
+# rev 1.3
 """
 colorbench/core/projects.py
 
@@ -17,6 +17,7 @@ Every refusal raises ProjectError with the message to show.
 
 from datetime import datetime
 
+from colorbench.core import palette as core_palette
 from colorbench.core import colors as core_colors
 
 NOTES_MAX_WORDS = 3000
@@ -262,6 +263,7 @@ def addable_colors(conn, project_id, basic_only=False, ignore_custom=False, fami
     project = conn.execute("SELECT brand FROM projects WHERE id = ?", (project_id,)).fetchone()
     if project is None:
         return []
+    basic_only = core_palette.limit_to_palette(conn, basic_only, project["brand"], ignore_custom=ignore_custom)
     needle = (text or "").strip().lower()
     out = []
     for r in conn.execute("""

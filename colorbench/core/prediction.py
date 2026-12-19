@@ -1,4 +1,4 @@
-# rev 1.5
+# rev 1.6
 """
 colorbench/core/prediction.py
 
@@ -23,6 +23,7 @@ report progress and be cancelled (solver.SearchCancelled propagates).
 import re
 
 from solver import MAX_INGREDIENTS, find_best_recipe, find_best_recipe_locked
+from colorbench.core import palette as core_palette
 from colorbench.core import mixing
 from colorbench.core.mixing import MixError
 from colorbench.core.library import effective_medium
@@ -84,6 +85,7 @@ def suggest(conn, target_hex, medium="Acrylic", brand="all", basic_only=False, i
                               "uncheck one of them and try again.")
 
     model = mixing.calibration_model(conn, ignore_custom)
+    basic_only = core_palette.limit_to_palette(conn, basic_only, brand, medium, ignore_custom)
     where, params = ["in_brand_library = 1"], []
     if basic_only:
         where.append("is_basic = 1")
@@ -194,6 +196,7 @@ def predict_recipe_for_hex(conn, target_hex, brand, ignore_custom, basic_only, m
     exclude_number (a color cannot be an ingredient of itself); each pool color is judged by its
     calibrated value. Returns {"ok": True, "ingredients", "medium"} or {"ok": False, "error"}."""
     medium = mixing.resolve_medium(medium)
+    basic_only = core_palette.limit_to_palette(conn, basic_only, brand, medium, ignore_custom, exclude_number)
     conditions = ["in_brand_library = 1"]
     # Only Acrylic also matches never-set mediums, as everywhere else; before rev 1.1 they were
     # pulled into every medium's pool and the recipe then failed to resolve.

@@ -1,4 +1,4 @@
-# rev 1.0
+# rev 1.1
 """
 colorbench/qt/reference_page.py
 
@@ -15,6 +15,7 @@ from PySide6.QtWidgets import (
     QComboBox, QFrame, QHBoxLayout, QLabel, QLineEdit, QPushButton, QScrollArea, QToolTip, QVBoxLayout, QWidget,
 )
 
+from colorbench.core import palette as core_palette
 from colorbench.core import database, library, reference_colors
 from colorbench.core import gamut as core_gamut
 from colorbench.core import settings as core_settings
@@ -238,11 +239,11 @@ class ReferencePage(QWidget):
         try:
             with database.connection(self.context.db_path) as conn:
                 medium, brand = library.read_context(conn)
-                pool = core_settings.get_settings(conn)["prediction_pool"]
+                pool = core_palette.pool_label(conn, core_settings.get_settings(conn)["prediction_pool"], brand, medium,
+                                               self.context.state.ignore_custom_colors)
         except sqlite3.Error as exc:
             self.context_label.setText(f"Could not read the database: {exc}")
             return
-        pool = "Palette only" if pool == "basic" else "Whole library"
         self.context_label.setText(f"Working in: {medium} · {brand}   |   Searching: {pool}   |   change on Library / Settings")
 
     def _set_screen(self, mode):

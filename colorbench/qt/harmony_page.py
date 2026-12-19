@@ -1,4 +1,4 @@
-# rev 1.4
+# rev 1.5
 """
 colorbench/qt/harmony_page.py
 
@@ -19,6 +19,7 @@ from PySide6.QtWidgets import (
     QLineEdit, QPushButton, QScrollArea, QSpinBox, QVBoxLayout, QWidget, QCheckBox,
 )
 
+from colorbench.core import palette as core_palette
 from colorbench.core import database, harmony, library, projects as core_projects, settings as core_settings
 from colorbench.qt import gamut, panels
 from colorbench.qt.color_picker import ColorPickerDialog
@@ -295,11 +296,11 @@ class HarmonyPage(QWidget):
                 self.medium, self.brand = library.working_context(conn, index)
                 self.families = [f["name"] for f in core_settings.families(conn)]
                 self.project = core_projects.active_project(conn)
+                pool = core_palette.pool_label(conn, s["prediction_pool"], self.brand, palette_name="Basic set only")
             self.basic_only = s["prediction_pool"] == "basic"
         except sqlite3.Error as exc:
             self.error.setText(f"Could not read the database: {exc}")
             return
-        pool = "Basic set only" if self.basic_only else "Whole library"
         self.context_label.setText(f"Working in: {self.brand}\nSearching: {pool}")
 
     def show_color(self, number):

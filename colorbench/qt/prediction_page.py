@@ -1,4 +1,4 @@
-# rev 1.11
+# rev 1.12
 """
 colorbench/qt/prediction_page.py
 
@@ -23,6 +23,7 @@ from PySide6.QtWidgets import (
 
 from colorbench.qt.batch_dialog import BatchDialog
 from colorbench.qt import panels
+from colorbench.core import palette as core_palette
 from colorbench.core import compare as core_compare
 from colorbench.core import database, inspect_photo, library, mixing, prediction, projects as core_projects, settings as core_settings
 from colorbench.qt.color_picker import ColorPickerDialog
@@ -354,8 +355,7 @@ class PredictionPage(QWidget):
             self.error.setText(f"Could not read the database: {exc}")
             return
         self.basic_only = s["prediction_pool"] == "basic"
-        pool = "Palette only" if self.basic_only else "Whole library"
-        self.context_label.setText(f"Working in: {self.medium} · {self.brand}   |   Searching: {pool}   |   change on Library / Settings")
+        self._show_context()
         self.project_label.setText(f"Active project: {self.project['name']}" if self.project else "Active project: None")
 
     def receive(self, target_hex=None, photo=None, note=None, run=False, target_lab=None):
@@ -712,6 +712,16 @@ class PredictionPage(QWidget):
     def _run_dialog(self, dialog):
         return dialog.exec() == QDialog.DialogCode.Accepted
 
+    def _show_context(self):
+        setting = "basic" if self.basic_only else "library"
+        try:
+            with database.connection(self.context.db_path) as conn:
+                pool = core_palette.pool_label(conn, setting, self.brand, self.medium,
+                                               self.context.state.ignore_custom_colors)
+        except sqlite3.Error:
+            return
+        self.context_label.setText(f"Working in: {self.medium} · {self.brand}   |   Searching: {pool}   |   change on Library / Settings")
+
     def _on_ignore_toggled(self, checked):
         self.context.state.ignore_custom_colors = checked
 
@@ -720,4 +730,5 @@ class PredictionPage(QWidget):
             self.ignore_custom.setChecked(value)
         if value:                  # the checkbox wins: let go of any custom or extracted color being kept
             self.locked -= {i["number"] for i in self.ingredients if i.get("custom") or i.get("extracted")}
+        self._show_context()
         self._render_recipe()

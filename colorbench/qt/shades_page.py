@@ -1,4 +1,4 @@
-# rev 1.4
+# rev 1.5
 """
 colorbench/qt/shades_page.py
 
@@ -17,6 +17,7 @@ from PySide6.QtWidgets import (
     QListWidgetItem, QMessageBox, QPushButton, QScrollArea, QVBoxLayout, QWidget,
 )
 
+from colorbench.core import palette as core_palette
 from colorbench.core import database, library, mixing, projects as core_projects, settings as core_settings, shades
 from colorbench.qt.color_picker import ColorPickerDialog
 from colorbench.qt.mixer_page import set_swatch, swatch
@@ -411,11 +412,12 @@ class ShadesPage(QWidget):
                 index = library.LibraryIndex.build(library.load_colors(conn))
                 self.medium, self.brand = library.working_context(conn, index)
                 self.project = core_projects.active_project(conn)
+                pool = core_palette.pool_label(conn, s["prediction_pool"], self.brand, self.medium,
+                                               self.context.state.ignore_custom_colors)
             self.basic_only = s["prediction_pool"] == "basic"
         except sqlite3.Error as exc:
             self.error.setText(f"Could not read the database: {exc}")
             return
-        pool = "Palette only" if self.basic_only else "Whole library"
         flag = "ON" if self.context.state.ignore_custom_colors else "OFF"
         self.context_label.setText(f"Working in: {self.medium} · {self.brand}   |   Searching: {pool} · Ignore Custom Colors {flag}")
         self._load_recent()

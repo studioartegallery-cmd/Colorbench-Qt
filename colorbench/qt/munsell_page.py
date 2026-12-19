@@ -1,4 +1,4 @@
-# rev 1.2
+# rev 1.3
 """
 colorbench/qt/munsell_page.py
 
@@ -21,6 +21,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
+from colorbench.core import palette as core_palette
 from colorbench.core import database, library, munsell_chips
 from colorbench.core import settings as core_settings
 from colorbench.qt import gamut, panels
@@ -299,11 +300,11 @@ class MunsellPage(QWidget):
         try:
             with database.connection(self.context.db_path) as conn:
                 medium, brand = library.read_context(conn)
-                pool = core_settings.get_settings(conn)["prediction_pool"]
+                pool = core_palette.pool_label(conn, core_settings.get_settings(conn)["prediction_pool"], brand, medium,
+                                               self.context.state.ignore_custom_colors)
         except sqlite3.Error as exc:
             self.context_label.setText(f"Could not read the database: {exc}")
             return
-        pool = "Palette only" if pool == "basic" else "Whole library"
         screen = core_settings.GAMUT_LABELS.get(self.mode, "standard")
         self.context_label.setText(f"Working in: {medium} · {brand}   |   Searching: {pool}   |   Screen: {screen}   |   "
                                    f"change on Library / Settings")

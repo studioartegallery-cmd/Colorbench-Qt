@@ -1,4 +1,4 @@
-# rev 1.1
+# rev 1.2
 """colorbench.core.palette (Qt migration step 4c), with parity against the web routes."""
 import re
 import shutil
@@ -140,6 +140,38 @@ class RuleTests(Base):
             conn.execute("UPDATE settings SET max_basic_colors = 40")
         self.assertEqual(start_again(), 40)
 
+
+
+class LimitToPaletteTests(unittest.TestCase):
+    """"Only my Palette" holds only while the Palette has a paint the search could use."""
+
+    def setUp(self):
+        self.conn = sqlite3.connect(":memory:")
+        self.conn.row_factory = sqlite3.Row
+        self.addCleanup(self.conn.close)
+        self.conn.execute("CREATE TABLE colors (number TEXT, brand TEXT, medium TEXT, is_basic INT, "
+                          "in_brand_library INT, is_custom_mix INT, is_extracted INT)")
+
+    def add(self, number, brand="Golden", medium=None, custom=0):
+        self.conn.execute("INSERT INTO colors VALUES (?, ?, ?, 1, 1, ?, 0)", (number, brand, medium, custom))
+
+    def test_an_empty_palette_means_the_whole_library(self):
+        self.assertFalse(palette.limit_to_palette(self.conn, True, "Golden", "Acrylic"))
+        self.assertEqual(palette.pool_label(self.conn, "basic", "Golden", "Acrylic"), "Whole library (your Palette is empty)")
+
+    def test_a_paint_of_the_brand_and_medium_keeps_the_search_to_the_palette(self):
+        self.add("1-1")
+        self.assertTrue(palette.limit_to_palette(self.conn, True, "golden", "Acrylic"))
+        self.assertEqual(palette.pool_label(self.conn, "basic", "Golden", "Acrylic"), "Palette only")
+        self.assertFalse(palette.limit_to_palette(self.conn, False, "Golden", "Acrylic"), "the setting says library")
+        self.assertFalse(palette.limit_to_palette(self.conn, True, "Liquitex", "Acrylic"))
+        self.assertFalse(palette.limit_to_palette(self.conn, True, "Golden", "Oil"))
+        self.assertFalse(palette.limit_to_palette(self.conn, True, "Golden", exclude_number="1-1"))
+
+    def test_a_palette_of_ignored_colors_counts_as_empty(self):
+        self.add("1-2", custom=1)
+        self.assertFalse(palette.limit_to_palette(self.conn, True, "Golden", ignore_custom=True))
+        self.assertTrue(palette.limit_to_palette(self.conn, True, "Golden"))
 
 if __name__ == "__main__":
     unittest.main()

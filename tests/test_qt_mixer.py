@@ -1,4 +1,4 @@
-# rev 1.3
+# rev 1.4
 """The Mixer page (Qt migration step 4f-2)."""
 import os
 import shutil
@@ -109,6 +109,10 @@ class LoadTests(Base):
     def test_pool_label_follows_the_setting(self):
         with closing(sqlite3.connect(self.db)) as c:
             c.execute("UPDATE settings SET prediction_pool='basic'")
+            c.commit()
+        self.assertIn("Whole library (your Palette is empty)", self.page().context_label.text())
+        with closing(sqlite3.connect(self.db)) as c:
+            c.execute("UPDATE colors SET is_basic = 1 WHERE number = '1-9'")
             c.commit()
         self.assertIn("Palette only", self.page().context_label.text())
 

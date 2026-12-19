@@ -1,4 +1,4 @@
-# rev 1.2
+# rev 1.3
 """
 colorbench/core/compare.py
 
@@ -16,6 +16,7 @@ import re
 
 import color_guess
 from solver import delta_e
+from colorbench.core import palette as core_palette
 
 _HEX = re.compile(r"^#?[0-9A-Fa-f]{6}$")
 
@@ -75,6 +76,7 @@ def candidates(conn, brand="", family="", basic_only=False, text=""):
     pickers, Compare steps outside the working Medium and Brand and is not limited to
     library members. `brand` and `family` are matched exactly (any case; "" = all);
     `text` matches name, brand or number."""
+    basic_only = core_palette.limit_to_palette(conn, basic_only, brand)
     needle = (text or "").strip().lower()
     out = []
     for r in conn.execute("SELECT number, name, brand, family, hex_value, is_basic, is_custom_mix, is_extracted "

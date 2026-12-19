@@ -1,6 +1,6 @@
 # ColorBench User Manual
 
-Version 5.17 · for the Qt desktop application on Linux
+Version 5.18 · for the Qt desktop application on Linux
 
 This manual explains what ColorBench is for, how its ideas fit together, how to use every page, and how to look after
 your data. If you only want to get started, read chapters 1 to 3, then jump to the worked examples in chapter 16.
@@ -225,7 +225,12 @@ the pickers, recipes and cards. **Renumber Library** (Admin) can change them; no
 
 The Mixer's color picker, Shades' picker and Prediction's search can look only in your **Palette** or in the **whole
 library** for the working medium and brand. You choose in **Settings → Color pool**. The pages say which is active, for
-example *"Searching: Palette only"*. If a search finds nothing, check this first.
+example *"Searching: Palette only"*.
+
+The Palette is the preferred source, not a requirement. While it holds nothing for the working brand and medium,
+*Only my Palette* searches the **whole library** instead, and the header says *"Whole library (your Palette is empty)"*.
+So you can try every page before you own a single paint. As soon as the Palette has a paint, the search keeps to it.
+With only one or two paints there, expect poor matches. If a search finds nothing, check the header first.
 
 ### 3.5 Ignore Custom Colors
 
@@ -1090,8 +1095,8 @@ The first start asks whether to copy your main library or start empty. The two l
 ## 17. Troubleshooting and questions
 
 **A search or the Mixer's picker finds nothing.**
-Check the header: *"Working in: …"* and *"Searching: Palette only"*. Either add paints to the Palette, choose *The whole
-library* in Settings, or change Medium/Brand on the Library. Also untick **Ignore Custom Colors** if you are looking for
+Check the header: *"Working in: …"* and *"Searching: …"*. With *"Palette only"*, add paints to the Palette or choose *The
+whole library* in Settings. You can also change Medium/Brand on the Library. Also untick **Ignore Custom Colors** if you are looking for
 your own mixes.
 
 **"can't mix different media together".**
@@ -1099,10 +1104,6 @@ All paints in one mix must share a medium. Remove the paint of the other medium.
 
 **"No slots filled in -- nothing to mix."**
 Enter at least one color with a percentage above zero.
-
-**Prediction says "There's nothing in your basic set to search yet…".**
-Your Palette (the program's older name for it is the *basic set*) is empty for this medium and brand. Add paints, or set
-the pool to the whole library.
 
 **"Palette is full".**
 Raise **Maximum Palette colors** in Settings, or remove a color from the Palette.

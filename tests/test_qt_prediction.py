@@ -1,4 +1,4 @@
-# rev 1.4
+# rev 1.5
 """The Prediction page (Qt migration step 4g-2)."""
 import os
 import shutil
@@ -103,9 +103,9 @@ class SuggestTests(Base):
 
     def test_a_core_refusal_is_shown_and_the_page_recovers(self):
         p = self.page()
-        self.sql("UPDATE colors SET is_basic = 0")
+        self.sql("UPDATE colors SET in_brand_library = 0")
         self.run_search(p)
-        self.assertIn("nothing in your basic set to search", p.error.text())
+        self.assertIn("nothing in the library to search", p.error.text())
         self.assertTrue(p.suggest_button.isEnabled())
         self.assertTrue(p.result_box.isHidden())
 

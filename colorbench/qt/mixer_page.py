@@ -1,4 +1,4 @@
-# rev 1.8
+# rev 1.9
 """
 colorbench/qt/mixer_page.py
 
@@ -25,6 +25,7 @@ from PySide6.QtWidgets import (
 
 import color_guess
 from colorbench.qt import panels
+from colorbench.core import palette as core_palette
 from colorbench.core import database, library, mixing, prediction, projects as core_projects, settings as core_settings
 from colorbench.core.library import effective_medium
 from colorbench.qt.color_picker import ColorPickerDialog
@@ -453,8 +454,7 @@ class MixerPage(QWidget):
         self.basic_only = s["prediction_pool"] == "basic"
         first = not getattr(self, "_loaded_once", False)
         self._loaded_once = True
-        pool = "Palette only" if self.basic_only else "Whole library"
-        self.context_label.setText(f"Working in: {self.medium} · {self.brand}   |   Searching: {pool}   |   change on Library / Settings")
+        self._show_context()
         self.project_label.setText(f"Active project: {self.project['name']}" if self.project else "Active project: None")
         for r in self.slot_rows:
             keep = r.family.currentData()
@@ -758,10 +758,21 @@ class MixerPage(QWidget):
     def _run_dialog(self, dialog):
         return dialog.exec() == QDialog.DialogCode.Accepted
 
+    def _show_context(self):
+        setting = "basic" if self.basic_only else "library"
+        try:
+            with database.connection(self.context.db_path) as conn:
+                pool = core_palette.pool_label(conn, setting, self.brand, self.medium,
+                                               self.context.state.ignore_custom_colors)
+        except sqlite3.Error:
+            return
+        self.context_label.setText(f"Working in: {self.medium} · {self.brand}   |   Searching: {pool}   |   change on Library / Settings")
+
     def _on_ignore_toggled(self, checked):
         self.context.state.ignore_custom_colors = checked
 
     def _on_state_ignore_changed(self, value):
         if self.ignore_custom.isChecked() != value:
             self.ignore_custom.setChecked(value)
+        self._show_context()
         self.update_inspector()              # the correction behind the mud check follows the checkbox

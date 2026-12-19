@@ -1,4 +1,4 @@
-# rev 1.2
+# rev 1.3
 """
 colorbench/qt/settings_page.py
 
@@ -430,7 +430,7 @@ class SettingsPage(QWidget):
         v.addLayout(form)
         v.addWidget(_hint("The most colors the Palette allows for each brand and medium."))
         v.addWidget(QLabel("Color pool"))
-        self.pool_basic = QRadioButton("Only my Palette")
+        self.pool_basic = QRadioButton("Only my Palette (the whole library while the Palette is empty)")
         self.pool_library = QRadioButton("The whole library (matching the Medium and Brand chosen on the Library)")
         self.pool_group = QButtonGroup(self)
         self.pool_group.addButton(self.pool_basic)

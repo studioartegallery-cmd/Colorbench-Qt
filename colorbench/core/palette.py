@@ -1,4 +1,4 @@
-# rev 1.1
+# rev 1.2
 """
 colorbench/core/palette.py
 
@@ -119,3 +119,31 @@ def remove_from_palette(conn, number):
     if a color of that number exists."""
     cur = conn.execute("UPDATE colors SET is_basic = 0 WHERE number = ?", (number,))
     return cur.rowcount > 0
+
+
+def limit_to_palette(conn, wanted, brand="", medium="", ignore_custom=False, exclude_number=None):
+    """Whether a search keeps to the Palette: only when the setting asks for it (`wanted`) and the Palette holds a
+    paint the search could use (of this brand and medium, "" or "All" for any). With none, the whole library is
+    searched instead, so ColorBench can be tried before any paint is owned."""
+    if not wanted:
+        return False
+    brand, medium = (brand or "").strip().lower(), (medium or "").strip().lower()
+    for r in conn.execute("SELECT number, brand, medium, is_custom_mix, is_extracted FROM colors "
+                          "WHERE is_basic = 1 AND in_brand_library = 1"):
+        if brand not in ("", "all") and (r["brand"] or "").lower() != brand:
+            continue
+        if medium not in ("", "all") and effective_medium(r["medium"]).lower() != medium:
+            continue
+        if (ignore_custom and (r["is_custom_mix"] or r["is_extracted"])) or r["number"] == exclude_number:
+            continue
+        return True
+    return False
+
+
+def pool_label(conn, setting, brand="", medium="", ignore_custom=False, palette_name="Palette only"):
+    """What a page's header says it is searching, for the Settings value `setting`."""
+    if setting != "basic":
+        return "Whole library"
+    if limit_to_palette(conn, True, brand, medium, ignore_custom):
+        return palette_name
+    return "Whole library (your Palette is empty)"

@@ -1,4 +1,4 @@
-# rev 1.1
+# rev 1.2
 """colorbench.core.projects (Qt migration step 4l)."""
 import shutil
 import sqlite3
@@ -261,7 +261,9 @@ class AddableColorsTests(Base):
         self.sql("UPDATE colors SET is_custom_mix = 1 WHERE number = ?", n1)
         self.sql("UPDATE colors SET is_extracted = 1 WHERE number = ?", n2)
         self.assertEqual({c["number"] for c in self.run_(P.addable_colors, a, basic_only=True)}, {n1, n2})
-        self.assertEqual(self.run_(P.addable_colors, a, basic_only=True, ignore_custom=True), [])
+        usable = {c["number"] for c in self.run_(P.addable_colors, a, basic_only=True, ignore_custom=True)}
+        self.assertTrue(n3 in usable and n1 not in usable and n2 not in usable,
+                        "the Palette holds nothing usable, so the whole library is offered")
         got = {c["number"]: c for c in self.run_(P.addable_colors, a)}
         self.assertTrue(got[n1]["custom"] and got[n2]["extracted"] and not got[n3]["custom"])
         self.assertNotIn(n1, {c["number"] for c in self.run_(P.addable_colors, a, ignore_custom=True)})
