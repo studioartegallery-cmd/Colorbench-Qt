@@ -1,6 +1,6 @@
 # ColorBench User Manual
 
-Version 5.18 · for the Qt desktop application on Linux
+Version 5.22 · for the Qt desktop application on Linux
 
 This manual explains what ColorBench is for, how its ideas fit together, how to use every page, and how to look after
 your data. If you only want to get started, read chapters 1 to 3, then jump to the worked examples in chapter 16.
@@ -753,6 +753,7 @@ membership and the extraction queue.
 | **+ Add Color** | Add a library color of the project's brand. |
 | **Extract Palette from Image…** | See 9.4. |
 | **Browse Project Shades** / **Load Project Shades** | The shade sets saved into this project. |
+| **Prepare Batch** | Under each color, the percentage and grams of each paint from its latest recipe. Each batch starts at 10 g; type another weight over it. |
 | **View Notes** / **Open Notes** | Free-form notes, up to **3,000 words**. |
 | **Remove** (on a color) | Takes the color out of the project only; the color stays in the Library. |
 

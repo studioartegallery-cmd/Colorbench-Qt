@@ -1,4 +1,4 @@
-# rev 1.0
+# rev 1.1
 """Tests for colorbench/core/references.py and the renumber/delete paths."""
 import json
 import shutil
@@ -14,6 +14,32 @@ from fixture_db import fixture_db_path
 
 def _ing(number, name="X", pct=50.0):
     return {"number": number, "name": name, "brand": "B", "hex": "#112233", "percentage": pct}
+
+
+class NumberReuseTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        db = Path(tmp.name) / "library.db"
+        shutil.copy2(fixture_db_path(), db)
+        self.conn = database.connect(db)
+        self.addCleanup(self.conn.close)
+
+    def _add(self, name):
+        return core_colors.insert_color(
+            self.conn, {"name": name, "brand": "Liquitex Basics Acrylic", "family": "blues", "hex_value": "#123456"})
+
+    def test_a_number_a_saved_recipe_mentions_is_not_given_out_again(self):
+        holder, gone = self._add("Holder"), self._add("Gone")
+        self.conn.execute("INSERT INTO recipes (color_number, created_at, ingredients_json) VALUES (?, 'now', ?)",
+                          (holder, json.dumps([_ing(gone, "Gone")])))
+        core_colors.delete_colors(self.conn, [gone])
+        self.assertNotEqual(self._add("New"), gone)
+
+    def test_a_number_nothing_mentions_is_free_again(self):
+        gone = self._add("Gone")
+        core_colors.delete_colors(self.conn, [gone])
+        self.assertEqual(self._add("New"), gone)
 
 
 class RemapSnapshotTests(unittest.TestCase):

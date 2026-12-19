@@ -1,4 +1,4 @@
-# rev 1.3
+# rev 1.4
 """Qt migration step 3: single-instance lock, startup order, main window.
 Runs headless (QT_QPA_PLATFORM=offscreen)."""
 import os
@@ -257,6 +257,26 @@ class WindowTests(unittest.TestCase):
 
     def test_the_page_area_paints_its_own_background(self):
         self.assertTrue(self.window().stack.autoFillBackground())
+
+    def test_opening_the_color_card_from_a_list_does_not_bring_up_search(self):
+        """The Card has no sidebar line. Focus falling on the sidebar while the page changed made it pick its first
+        line, so Search stayed visible behind the Card and its title showed through."""
+        with closing(sqlite3.connect(self.db)) as conn:
+            number = conn.execute("SELECT number FROM colors LIMIT 1").fetchone()[0]
+        w = self.window()
+        w.show()
+        w.activateWindow()
+        pump()
+        w.pages["library"].table.setFocus()
+        pump()
+        w.navigate("card", number=number)
+        pump()
+        shown = [w.stack.widget(i) for i in range(w.stack.count()) if w.stack.widget(i).isVisible()]
+        self.assertEqual(shown, [w.pages["card"]])
+        self.assertEqual(w.current_key(), "card")
+        self.assertEqual(w.sidebar.currentRow(), -1)
+        w.show_page("search")          # the sidebar still works from the Card
+        self.assertEqual(w.current_key(), "search")
 
     def test_status_bar_counts_colors_and_names_the_database(self):
         w = self.window()

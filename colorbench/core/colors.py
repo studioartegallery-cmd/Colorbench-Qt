@@ -1,4 +1,4 @@
-# rev 1.3
+# rev 1.4
 """
 colorbench/core/colors.py
 
@@ -28,7 +28,7 @@ from datetime import datetime
 
 import admin_maintenance as admin_ops
 from colorbench.core.library import effective_medium
-from colorbench.core.references import _walk, ingredient_reference_count
+from colorbench.core.references import _walk, ingredient_reference_count, referenced_numbers
 
 INSERT_NUMBER_RETRIES = 8
 
@@ -64,8 +64,9 @@ def register_brand(conn, brand):
 def next_color_number(conn, brand):
     """This brand's sort_order plus the next free sequence number in it,
     appended at the end (an ordinary insert is never re-sorted; only an explicit
-    Renumber Library does that). A blank brand uses the sort_order-0 bucket and
-    is not registered."""
+    Renumber Library does that). A deleted color's number that a saved ingredient
+    list still mentions is not given out again: the list would then mean the new
+    color. A blank brand uses the sort_order-0 bucket and is not registered."""
     brand = (brand or "").strip()
     if brand:
         register_brand(conn, brand)
@@ -74,10 +75,12 @@ def next_color_number(conn, brand):
     else:
         sort_order = 0
         rows = conn.execute("SELECT number FROM colors WHERE brand IS NULL OR brand = ''").fetchall()
+    taken = [str(r["number"]) for r in rows]
+    taken += [number for number in referenced_numbers(conn) if number.startswith(f"{sort_order}-")]
     max_seq = 0
-    for r in rows:
+    for number in taken:
         try:
-            seq = int(str(r["number"]).rsplit("-", 1)[-1])
+            seq = int(number.rsplit("-", 1)[-1])
         except ValueError:
             continue
         max_seq = max(max_seq, seq)

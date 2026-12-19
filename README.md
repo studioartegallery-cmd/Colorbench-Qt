@@ -10,7 +10,7 @@ no network access.
 
 | | |
 |---|---|
-| **Version** | 5.18 |
+| **Version** | 5.22 |
 | **Platform** | Linux. Developed and tested on Fedora with Python 3.14; other distributions should work but have not been tried |
 | **Toolkit** | Python 3, Qt 6 through PySide6 |
 | **Data** | One SQLite file plus folders of pictures, in `~/.local/share/colorbench` |

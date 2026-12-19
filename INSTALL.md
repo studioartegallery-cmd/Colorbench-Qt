@@ -210,7 +210,7 @@ photos and cards.
 prints, for a healthy installation:
 
 ```
-ColorBench 5.18 environment OK; library folder: /home/you/.local/share/colorbench; Admin page: True
+ColorBench 5.22 environment OK; library folder: /home/you/.local/share/colorbench; Admin page: True
 ```
 
 If a library is missing it names it (for example *"ColorBench is missing: mixbox — run packaging/linux/install.sh"*).

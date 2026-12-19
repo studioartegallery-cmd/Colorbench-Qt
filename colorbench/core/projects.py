@@ -1,4 +1,4 @@
-# rev 1.3
+# rev 1.4
 """
 colorbench/core/projects.py
 
@@ -15,6 +15,7 @@ is open ("active", settings.active_project_id) so "save to project" knows where 
 Every refusal raises ProjectError with the message to show.
 """
 
+import json
 from datetime import datetime
 
 from colorbench.core import palette as core_palette
@@ -211,10 +212,12 @@ def remove_color(conn, project_id, number):
 
 def member_cards(conn, project_id, wide=None):
     """The project's colors as display cards (see harmony.color_card), oldest addition first, each with
-    the latest recipe's delta_e and its match tier ({"key", "label"} or None)."""
+    the latest recipe's delta_e, its match tier ({"key", "label"} or None) and its ingredients (None
+    for a color with no recipe)."""
     rows = conn.execute("""
         SELECT c.number, c.name, c.brand, c.hex_value, c.is_custom_mix, c.is_extracted, pc.added_at,
-               c.lab_l, c.lab_a, c.lab_b, c.measured_lab_l, c.measured_lab_a, c.measured_lab_b, r.delta_e
+               c.lab_l, c.lab_a, c.lab_b, c.measured_lab_l, c.measured_lab_a, c.measured_lab_b, r.delta_e,
+               r.ingredients_json
         FROM project_colors pc
         JOIN colors c ON c.number = pc.color_number
         LEFT JOIN recipes r ON r.id = (SELECT id FROM recipes WHERE color_number = c.number ORDER BY id DESC LIMIT 1)
@@ -231,6 +234,7 @@ def member_cards(conn, project_id, wide=None):
             "measured_lab_l": r["measured_lab_l"], "measured_lab_a": r["measured_lab_a"],
             "measured_lab_b": r["measured_lab_b"]}, wide)
         card["delta_e"] = r["delta_e"]
+        card["ingredients"] = None if r["ingredients_json"] is None else json.loads(r["ingredients_json"])
         card["match_tier"] = None
         if r["delta_e"] is not None:
             key, label = prediction.match_tier(r["delta_e"])

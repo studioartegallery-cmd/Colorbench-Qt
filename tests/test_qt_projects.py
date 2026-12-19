@@ -303,7 +303,7 @@ class DetailTests(Base):
         self.assertFalse(card.delta_label.isHidden())
         self.sql("DELETE FROM recipes")
         p.show_detail(a)
-        self.assertTrue(p.cards[0].delta_label.isHidden())
+        self.assertEqual(p.cards[0].delta_label.text(), "No recipe — ΔE —")
 
     def test_remove_only_ends_the_membership(self):
         a = self.make("Sunset", n_colors=3)

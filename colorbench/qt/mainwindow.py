@@ -1,4 +1,4 @@
-# rev 1.15
+# rev 1.16
 """
 colorbench/qt/mainwindow.py
 
@@ -16,7 +16,7 @@ from pathlib import Path
 from PySide6.QtCore import QSettings, Qt, QSize, QUrl
 from PySide6.QtGui import QAction, QActionGroup, QDesktopServices, QKeySequence
 from PySide6.QtWidgets import (
-    QApplication, QDialog, QHBoxLayout, QLabel, QListWidget, QListWidgetItem, QMainWindow,
+    QAbstractScrollArea, QApplication, QDialog, QHBoxLayout, QLabel, QListWidget, QListWidgetItem, QMainWindow,
     QMessageBox, QStackedWidget, QWidget,
 )
 
@@ -41,6 +41,18 @@ SIDEBAR_STYLE = (
 )
 
 
+class Sidebar(QListWidget):
+    """The page list. A list given the focus with no line current makes its first line current by itself. Here that
+    opens Search, and the focus can arrive in the middle of a page change (the Color Card and the Tutorial have no
+    line), which left Search visible behind the new page. So focus alone never picks a line."""
+
+    def focusInEvent(self, event):
+        if self.currentRow() >= 0:
+            super().focusInEvent(event)
+        else:
+            QAbstractScrollArea.focusInEvent(self, event)
+
+
 class MainWindow(QMainWindow):
     def __init__(self, db_path, version="", admin_enabled=False, log_path=None):
         super().__init__()
@@ -62,7 +74,7 @@ class MainWindow(QMainWindow):
         row = QHBoxLayout(central)
         row.setContentsMargins(0, 0, 0, 0)
         row.setSpacing(0)
-        self.sidebar = QListWidget()
+        self.sidebar = Sidebar()
         self.sidebar.setObjectName("sidebar")
         self.sidebar.setFixedWidth(SIDEBAR_WIDTH)
         self.sidebar.setFrameShape(QListWidget.Shape.NoFrame)

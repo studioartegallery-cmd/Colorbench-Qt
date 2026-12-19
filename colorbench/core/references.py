@@ -1,4 +1,4 @@
-# rev 1.0
+# rev 1.1
 """
 colorbench/core/references.py
 
@@ -11,7 +11,8 @@ ingredient lists kept the old numbers: cards printed color numbers that no
 longer match the library (and a later new color could reuse an old number).
 remap_snapshot_numbers() fixes the JSON side, and
 ingredient_reference_count() tells a caller how many saved lists would be
-affected by deleting colors.
+affected by deleting colors, and referenced_numbers() which numbers they still
+mention, so that a new color is never given one of them.
 """
 import json
 
@@ -91,6 +92,19 @@ def remap_snapshot_numbers(conn, mapping):
                 (json.dumps(data), rowid))
             changed_rows += 1
     return changed_rows
+
+
+def referenced_numbers(conn):
+    """Every color number written in any saved ingredient list."""
+    found = set()
+    for table, column in _existing_columns(conn):
+        for (raw,) in conn.execute(f"SELECT {column} FROM {table} WHERE {column} IS NOT NULL"):
+            try:
+                data = json.loads(raw)
+            except (TypeError, ValueError):
+                continue
+            _walk(data, lambda entry: found.add(str(entry["number"])))
+    return found
 
 
 def ingredient_reference_count(conn, numbers):

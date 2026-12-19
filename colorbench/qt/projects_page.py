@@ -1,4 +1,4 @@
-# rev 1.7
+# rev 1.9
 """
 colorbench/qt/projects_page.py
 
@@ -19,11 +19,11 @@ from pathlib import Path
 
 from PySide6.QtCore import QEvent, Qt
 from PySide6.QtWidgets import (
-    QDialog, QDialogButtonBox, QFrame, QGridLayout, QHBoxLayout, QLabel, QLineEdit, QListWidget,
+    QDialog, QDialogButtonBox, QDoubleSpinBox, QFrame, QGridLayout, QHBoxLayout, QLabel, QLineEdit, QListWidget,
     QListWidgetItem, QMessageBox, QPlainTextEdit, QProgressBar, QPushButton, QScrollArea, QStackedWidget, QVBoxLayout, QWidget,
 )
 
-from colorbench.core import database, extraction, library, projects, shades
+from colorbench.core import batch, database, extraction, library, projects, shades
 from colorbench.core import settings as core_settings
 from colorbench.qt import gamut, panels
 from colorbench.qt.color_picker import ColorPickerDialog
@@ -130,7 +130,8 @@ class ProjectRow(QFrame):
 
 
 class ProjectCard(QFrame):
-    """One color of a project: swatch, name, hex, Lab, Munsell, match tier, Remove."""
+    """One color of a project: swatch, name, hex, Lab, Munsell, match tier, Remove. Every card has the same
+    lines in the same places, so that the cards of a row line up."""
 
     def __init__(self, page, card):
         super().__init__()
@@ -140,7 +141,6 @@ class ProjectCard(QFrame):
         col = QVBoxLayout(self)
         badge = "Custom mix" if card["custom"] else "Extracted" if card["extracted"] else ""
         self.badge = QLabel(badge)
-        self.badge.setVisible(bool(badge))
         self.badge.setStyleSheet("color: #666; font-size: 11px;")
         col.addWidget(self.badge)
         self.swatch = swatch(CARD_WIDTH - 24)
@@ -150,25 +150,92 @@ class ProjectCard(QFrame):
         self.title = QLabel(f"#{card['number']} — {card['name']}")
         f = self.title.font(); f.setBold(True); self.title.setFont(f)
         self.title.setWordWrap(True)
+        self.title.setAlignment(Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignTop)
+        self.title.ensurePolished()
+        self.title.setMinimumHeight(2 * self.title.fontMetrics().lineSpacing())      # a short name keeps two lines
         lab = card["lab"]
         self.hex_label = QLabel(card["hex"])
         self.lab_label = QLabel(f"L {lab['L']}  a {lab['a']}  b {lab['b']}")
         self.munsell_label = QLabel(card["munsell"] or "no Munsell for this reading")
         for w in (self.title, self.hex_label, self.lab_label, self.munsell_label):
             col.addWidget(w)
-        self.delta_label = QLabel("")
+        tier = card.get("match_tier")
         if card.get("delta_e") is not None:
-            tier = card.get("match_tier")
-            self.delta_label.setText((f"{tier['label']} — " if tier else "") + f"ΔE {card['delta_e']}")
-            if tier:
-                self.delta_label.setStyleSheet(f"color: {TIER_COLORS.get(tier['cls'], '#444')};")
-        self.delta_label.setVisible(card.get("delta_e") is not None)
+            text = (f"{tier['label']} — " if tier else "") + f"ΔE {card['delta_e']}"
+            color = TIER_COLORS.get(tier["cls"], "#444") if tier else None
+        else:                   # nothing to measure against: say so in the same line, never a made-up figure
+            text = "No recipe — ΔE —" if card.get("ingredients") is None else "No target — ΔE —"
+            color = TIER_COLORS["fair"]
+        self.delta_label = QLabel(text)
+        if color:
+            self.delta_label.setStyleSheet(f"color: {color};")
         col.addWidget(self.delta_label)
+        col.addStretch(1)
         self.remove_button = QPushButton("Remove")
         self.remove_button.setToolTip("Removes from this project only — the color stays in your library. "
                                       "To delete it entirely, use Delete on the Library page.")
         self.remove_button.clicked.connect(lambda: page.remove_color(card["number"]))
         col.addWidget(self.remove_button)
+
+
+class WeightBox(QDoubleSpinBox):
+    """A batch weight. The mouse wheel scrolls the page past it unless the box was clicked into."""
+
+    def __init__(self, grams):
+        super().__init__()
+        self.setFocusPolicy(Qt.FocusPolicy.StrongFocus)
+        self.setRange(0.01, 10000)
+        self.setDecimals(2)
+        self.setSuffix(" g")
+        self.setValue(grams)
+
+    def wheelEvent(self, event):
+        if self.hasFocus():
+            super().wheelEvent(event)
+        else:
+            event.ignore()
+
+
+class BatchBox(QFrame):
+    """Under a project color: its batch weight (type over it) and the grams of each paint."""
+
+    def __init__(self, ingredients, total, on_total):
+        super().__init__()
+        panels.mark(self)
+        self.setFixedWidth(CARD_WIDTH)
+        grid = QGridLayout(self)
+        grid.setColumnStretch(0, 1)
+        self.used = [i for i in ingredients or [] if i["percentage"] > 0]
+        self.total, self.gram_labels = None, []
+        if not self.used:
+            none = QLabel("No recipe for this color.")
+            none.setWordWrap(True)
+            grid.addWidget(none, 0, 0)
+            return
+        top = QHBoxLayout()
+        head = QLabel("Batch")
+        f = head.font(); f.setBold(True); head.setFont(f)
+        self.total = WeightBox(total)
+        top.addWidget(head); top.addWidget(self.total, 1)
+        grid.addLayout(top, 0, 0, 1, 3)
+        right = Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignTop
+        for row, ing in enumerate(self.used, 1):
+            name = QLabel(f"#{ing['number']} {ing['name']}")
+            name.setWordWrap(True)
+            weight = QLabel("")
+            f = weight.font(); f.setBold(True); weight.setFont(f)
+            grid.addWidget(name, row, 0)
+            grid.addWidget(QLabel(f"{ing['percentage']}%"), row, 1, right)
+            grid.addWidget(weight, row, 2, right)
+            self.gram_labels.append(weight)
+        self.total.valueChanged.connect(self._weigh)
+        self.total.valueChanged.connect(on_total)
+        self._weigh()
+
+    def _weigh(self, *_):
+        grams = batch.batch_grams([i["percentage"] for i in self.used], self.total.value())
+        for label, value in zip(self.gram_labels, grams):
+            label.setText(f"{value:.2f} g" if value else "under 0.01 g")
 
 
 class NotesDialog(QDialog):
@@ -291,6 +358,9 @@ class ProjectsPage(QWidget):
         self.detail = None              # the open project view's data, or None on the list
         self.rows = []
         self.cards = []
+        self.batch_boxes = []           # one under each card, once Prepare Batch was pressed for the project
+        self._batch_for = set()         # ids of those projects, for this run
+        self._batch_grams = {}          # (project id, color number) -> the weight typed, for this run
         self.worker = None              # a running ExtractWorker / CommitWorker
         self._pending_replace = None    # (project, image, k, question) to ask once the worker thread has finished
 
@@ -427,8 +497,10 @@ class ProjectsPage(QWidget):
         cap = QLabel("Project Notes"); cap.setEnabled(False)
         self.inspector["notes"] = QLabel("No notes yet.")
         self.inspector["notes"].setWordWrap(True)
+        self.batch_button = QPushButton("Prepare Batch")
         self.open_notes_button = QPushButton("Open Notes")
-        bl.addWidget(cap); bl.addWidget(self.inspector["notes"]); bl.addWidget(self.open_notes_button)
+        bl.addWidget(cap); bl.addWidget(self.inspector["notes"])
+        bl.addWidget(self.batch_button); bl.addWidget(self.open_notes_button)
         bl.addStretch(1)
         side.addWidget(box)
         side.addStretch(1)
@@ -442,6 +514,7 @@ class ProjectsPage(QWidget):
         self.add_button.clicked.connect(self.add_color)
         self.notes_button.clicked.connect(self.view_notes)
         self.open_notes_button.clicked.connect(self.view_notes)
+        self.batch_button.clicked.connect(self.prepare_batch)
         self.browse_button.clicked.connect(self.browse_shades)
         self.load_shades_button.clicked.connect(self.load_shades)
         self.extract_list_button.clicked.connect(lambda: self.extract_palette())
@@ -611,9 +684,12 @@ class ProjectsPage(QWidget):
             card.remove_button.setVisible(editable)
 
     def _show_cards(self, cards):
-        for c in self.cards:
+        for c in self.cards + self.batch_boxes:
             c.hide(); c.setParent(None); c.deleteLater()
         self.cards = [ProjectCard(self, c) for c in cards]
+        pid = self.detail["project"]["id"]
+        self.batch_boxes = [self._batch_box(pid, c) for c in cards] if pid in self._batch_for else []
+        self.batch_button.setEnabled(bool(cards))
         self.cards_empty.setVisible(not cards)
         self._flow_cards()
 
@@ -622,13 +698,33 @@ class ProjectsPage(QWidget):
             self.cards_grid.takeAt(0)
         columns = max(1, (self.cards_scroll.viewport().width() - 16) // (CARD_WIDTH + 12))
         for i, card in enumerate(self.cards):
-            self.cards_grid.addWidget(card, i // columns, i % columns)
+            self.cards_grid.addWidget(card, 2 * (i // columns), i % columns)
             card.show()
+        for i, box in enumerate(self.batch_boxes):
+            self.cards_grid.addWidget(box, 2 * (i // columns) + 1, i % columns, Qt.AlignmentFlag.AlignTop)
+            box.show()
+        # any height to spare goes under the last row, so no card is stretched
+        below = 2 * ((len(self.cards) + columns - 1) // columns)
+        for row in range(self.cards_grid.rowCount()):
+            self.cards_grid.setRowStretch(row, 0)
+        self.cards_grid.setRowStretch(below, 1)
 
     def eventFilter(self, obj, event):
         if obj is self.cards_scroll.viewport() and event.type() == QEvent.Type.Resize and self.cards:
             self._flow_cards()
         return super().eventFilter(obj, event)
+
+    def _batch_box(self, project_id, card):
+        key = (project_id, card["number"])
+        return BatchBox(card["ingredients"], self._batch_grams.get(key, batch.DEFAULT_GRAMS),
+                        lambda grams: self._batch_grams.__setitem__(key, grams))
+
+    def prepare_batch(self):
+        """Show (or renew, from the recipes as they are now) the batch box under every color."""
+        if not self.detail:
+            return
+        self._batch_for.add(self.detail["project"]["id"])
+        self._reload()
 
     def _show_notes_preview(self, notes):
         self.inspector["notes"].setText((notes or "").strip() or "No notes yet.")
