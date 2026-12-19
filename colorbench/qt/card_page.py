@@ -1,4 +1,4 @@
-# rev 1.0
+# rev 1.1
 """
 colorbench/qt/card_page.py
 
@@ -20,6 +20,7 @@ from PySide6.QtWidgets import (
 )
 
 from colorbench.core import cards, database, images
+from colorbench.qt.batch_dialog import BatchDialog
 from colorbench.qt.mixer_page import set_swatch, swatch
 
 PHOTO_FILTER = "Photos (*.jpg *.jpeg *.png *.webp *.tif *.tiff)"
@@ -239,6 +240,7 @@ class CardPage(QWidget):
         self.measured_info = None
         self.match_label = None
         self.ingredient_rows = []
+        self.batch_button = None
         card = self.card
         if card is None:
             self.layout_.addWidget(QLabel("Color not found."))
@@ -438,6 +440,10 @@ class CardPage(QWidget):
             row.addWidget(sw); row.addWidget(label, 1)
             col.addLayout(row)
             self.ingredient_rows.append(label)
+        if any(i["percentage"] > 0 for i in card["ingredients"]):
+            self.batch_button = QPushButton("Prepare batch")
+            self.batch_button.clicked.connect(lambda: self._run_dialog(BatchDialog(card["ingredients"], self)))
+            col.addWidget(self.batch_button, 0, Qt.AlignmentFlag.AlignLeft)
         return box
 
     def _export_row(self):

@@ -1,6 +1,6 @@
 # ColorBench User Manual
 
-Version 5.15 · for the Qt desktop application on Linux
+Version 5.16 · for the Qt desktop application on Linux
 
 This manual explains what ColorBench is for, how its ideas fit together, how to use every page, and how to look after
 your data. If you only want to get started, read chapters 1 to 3, then jump to the worked examples in chapter 16.
@@ -576,6 +576,17 @@ color is mixed using its **measured** value; an unmeasured color uses its catalo
 
 ---
 
+### 7.7 Prepare batch
+
+**Prepare batch** turns a recipe into weights for your balance. It is on the **Mixer** (beside the Pin buttons), on a
+**Prediction** result and on a **Color Card**. The window lists each paint with its grams for a batch of **10 g**. Type
+another weight in **Batch weight** and the grams follow.
+
+![The Prepare batch window](docs/images/batch.png)
+
+The percentages are read as shares **by weight**, so no density is needed. They are scaled to make the whole batch, even
+when they do not add up to 100. A balance that reads to 0.01 g is recommended.
+
 ## 8. Prediction
 
 ![Prediction](docs/images/prediction.png)
@@ -649,6 +660,7 @@ usual. **Clear target** hides the comparison and empties Mix 1. A photo handed o
 | Button | Action |
 |---|---|
 | **Compare…** | Opens a window with the target and the closest match side by side, with their ΔE. |
+| **Prepare batch** | Lists the grams of each paint in the recipe (7.7). |
 | **Accept** | Opens an **Add to library** window asking for a **Name** and **Family** (and, if a project is active, *Also save to <project>*), then saves the closest match as a **Custom** color with its recipe. **Show in Library** and **View Color Card** then appear. |
 
 When you arrive from **Inspect** (chapter 11), the target and the photo are already filled in, and **Accept** saves the
@@ -884,6 +896,7 @@ average color of the square becomes the measured color. Then **Save this card**.
 
 The card's **title is the color's live name**; the ingredients are the recipe's frozen snapshot.
 
+* **Prepare batch**, under the ingredients, lists the grams of each paint (7.7).
 * **Export PDF** writes the card. A new **revision** is created only if the name, hex, recipe or decision really changed,
   so printing twice does not clutter your folder.
 * **Force reprint** always writes a new revision.

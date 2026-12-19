@@ -1,9 +1,10 @@
-# rev 1.16
+# rev 1.17
 """colorbench/core/version.py -- the application release shown on cards, PDFs and the About page, and the
 developer switch for the Admin page.
 
 Raise APP_VERSION whenever the application changes (once per batch of changes).
 
+  5.16 Prepare batch on the Mixer, Prediction and the Color Card: the grams of each paint for a chosen weight
   5.15 The Tutorial's About and Settings pictures show this program, not the old one
   5.14 MIT License (was: GNU GPL wording) on About and in the Tutorial
   5.13 Tutorial wording for the active project; manual, README and pictures brought up to date
@@ -28,7 +29,7 @@ Raise APP_VERSION whenever the application changes (once per batch of changes).
 
 import os
 
-APP_VERSION = "5.15"
+APP_VERSION = "5.16"
 
 # Dev-only Admin page gate. Ordinary launches keep Admin unavailable; developers opt in with COLORBENCH_DEBUG=1.
 # Values other than the documented "1" stay off.

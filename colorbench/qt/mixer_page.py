@@ -1,4 +1,4 @@
-# rev 1.7
+# rev 1.8
 """
 colorbench/qt/mixer_page.py
 
@@ -331,6 +331,8 @@ class MixerPage(QWidget):
         mix_row.addWidget(self.mix_button, 1)
         for b in self.pin_buttons:
             mix_row.addWidget(b)
+        self.batch_button = QPushButton("Prepare batch")
+        mix_row.addWidget(self.batch_button)
         rl.addLayout(mix_row)
         rl.addWidget(self.mix_error)
         col.addWidget(recipe)
@@ -401,6 +403,7 @@ class MixerPage(QWidget):
 
         self.mix_button.clicked.connect(self.mix)
         self.clear_target_button.clicked.connect(self.clear_target)
+        self.batch_button.clicked.connect(self.prepare_batch)
         self.add_button.clicked.connect(self.add_to_library)
         self.discard_button.clicked.connect(self.discard)
         self.view_card_button.clicked.connect(self._view_card)
@@ -592,6 +595,26 @@ class MixerPage(QWidget):
                                                brand=self.brand)[0]
         except mixing.MixError:
             return None
+
+    def prepare_batch(self):
+        """The grams of each paint in the slots, for a batch of a chosen weight."""
+        self.mix_error.setText("")
+        try:
+            with database.connection(self.context.db_path) as conn:
+                ingredients = mixing.slots_to_ingredients(conn, self.slots(), self.medium,
+                                                          ignore_custom=self.context.state.ignore_custom_colors,
+                                                          brand=self.brand)[0]
+        except mixing.MixError as exc:
+            self.mix_error.setText(str(exc))
+            return
+        except sqlite3.Error as exc:
+            self.mix_error.setText(f"Could not read the database: {exc}")
+            return
+        if not ingredients:
+            self.mix_error.setText("No slots filled in -- nothing to prepare.")
+            return
+        from colorbench.qt.batch_dialog import BatchDialog      # it takes its swatches from this module
+        self._run_dialog(BatchDialog(ingredients, self))
 
     # ----- mix ---------------------------------------------------------------------------------------------
     def mix(self):

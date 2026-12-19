@@ -1,4 +1,4 @@
-# rev 1.2
+# rev 1.3
 """The Mixer page (Qt migration step 4f-2)."""
 import os
 import shutil
@@ -69,6 +69,29 @@ class Base(unittest.TestCase):
             c.execute("INSERT INTO projects (id, name, brand, notes) VALUES (1, 'Harbour', ?, '')", (brand,))
             c.execute("UPDATE settings SET active_project_id = 1")
             c.commit()
+
+
+class BatchTests(Base):
+    def opened(self, p):
+        dialogs = []
+        p._run_dialog = dialogs.append
+        p.batch_button.click()
+        return dialogs
+
+    def test_prepare_batch_lists_grams_of_the_slots_and_follows_the_weight(self):
+        p = self.page()
+        self.fill(p, ("1-9", 30), ("1-1", 20))
+        dialog, = self.opened(p)
+        self.assertEqual([g.text() for g in dialog.gram_labels], ["6.00 g", "4.00 g"])
+        dialog.total.setValue(5)
+        self.assertEqual([g.text() for g in dialog.gram_labels], ["3.00 g", "2.00 g"])
+
+    def test_prepare_batch_with_empty_slots_says_so(self):
+        p = self.page()
+        for r in p.slot_rows:
+            r.clear()
+        self.assertEqual(self.opened(p), [])
+        self.assertIn("nothing to prepare", p.mix_error.text())
 
 
 class LoadTests(Base):

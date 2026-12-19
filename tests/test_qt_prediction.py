@@ -1,4 +1,4 @@
-# rev 1.3
+# rev 1.4
 """The Prediction page (Qt migration step 4g-2)."""
 import os
 import shutil
@@ -489,6 +489,19 @@ class TryInMixerTests(EditTests.__base__):
         self.assertTrue(mixer.target_row.isHidden())
         self.assertFalse(first.holds_target)
         self.assertEqual(first.hex_label.text(), "")
+
+
+class BatchTests(Base):
+    def test_prepare_batch_lists_the_recipe_in_grams(self):
+        p = self.page()
+        self.run_search(p)
+        dialogs = []
+        p._run_dialog = dialogs.append
+        p.batch_button.click()
+        dialog, = dialogs
+        self.assertEqual(len(dialog.gram_labels), sum(1 for i in p.ingredients if i["percentage"] > 0))
+        grams = [float(g.text().removesuffix(" g")) for g in dialog.gram_labels]
+        self.assertAlmostEqual(sum(grams), 10.0, places=2)
 
 
 class CompareAndAcceptTests(Base):

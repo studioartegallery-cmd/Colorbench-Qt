@@ -1,4 +1,4 @@
-# rev 1.0
+# rev 1.1
 """The Color Card page and its crop dialog (Qt migration step 4p)."""
 import json
 import os
@@ -221,6 +221,17 @@ class MixCardTests(Base):
     def test_the_whole_page_renders(self):
         p = self.page(); p.resize(900, 700); p.show()
         self.assertGreater(p.grab().toImage().width(), 800)
+
+
+class BatchTests(Base):
+    def test_prepare_batch_lists_the_cards_ingredients_in_grams(self):
+        p = self.page()
+        p.batch_button.click()
+        dialog, = p.dialogs
+        self.assertEqual(len(dialog.gram_labels), len(p.ingredient_rows))
+        dialog.total.setValue(20)
+        grams = [float(g.text().removesuffix(" g")) for g in dialog.gram_labels]
+        self.assertAlmostEqual(sum(grams), 20.0, places=2)
 
 
 class OtherVariantTests(Base):

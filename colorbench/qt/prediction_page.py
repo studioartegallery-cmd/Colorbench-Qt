@@ -1,4 +1,4 @@
-# rev 1.10
+# rev 1.11
 """
 colorbench/qt/prediction_page.py
 
@@ -21,6 +21,7 @@ from PySide6.QtWidgets import (
     QLineEdit, QProgressBar, QPushButton, QScrollArea, QVBoxLayout, QWidget,
 )
 
+from colorbench.qt.batch_dialog import BatchDialog
 from colorbench.qt import panels
 from colorbench.core import compare as core_compare
 from colorbench.core import database, inspect_photo, library, mixing, prediction, projects as core_projects, settings as core_settings
@@ -296,7 +297,8 @@ class PredictionPage(QWidget):
         self.mixer_button = QPushButton("Try in Mixer")
         self.mixer_button.setToolTip("Open the Mixer with these colors and percentages, to adjust them by hand")
         self.mixer_button.hide()                  # part of editing the recipe
-        for b in (self.edit_button, self.compare_button, self.accept_button, self.mixer_button):
+        self.batch_button = QPushButton("Prepare batch")
+        for b in (self.edit_button, self.compare_button, self.accept_button, self.batch_button, self.mixer_button):
             actions.addWidget(b)
         actions.addStretch(1)
         rl.addLayout(actions)
@@ -323,6 +325,7 @@ class PredictionPage(QWidget):
         self.reset_button.clicked.connect(self.reset_edits)
         self.add_color_button.clicked.connect(self.add_color)
         self.compare_button.clicked.connect(self.compare)
+        self.batch_button.clicked.connect(self.prepare_batch)
         self.accept_button.clicked.connect(self.accept_result)
         self.mixer_button.clicked.connect(self.try_in_mixer)
         self.show_in_library_button.clicked.connect(self._show_saved)
@@ -489,7 +492,7 @@ class PredictionPage(QWidget):
 
     def _set_result_actions(self, on):
         self.edit_button.setEnabled(on)
-        for b in (self.accept_button, self.compare_button):
+        for b in (self.accept_button, self.compare_button, self.batch_button):
             b.setEnabled(on and not self.removed_since_search)
 
     # ----- recipe / edit mode -------------------------------------------------------------------------------------
@@ -605,6 +608,12 @@ class PredictionPage(QWidget):
         note = "" if self.source_label.isHidden() else self.source_label.text().removeprefix("Target: ").split(" — ")[0]
         self.context.navigator("mixer", recipe=[(i["number"], i["percentage"]) for i in self.ingredients],
                                target_hex=self.result["target_hex"], target_lab=self.result.get("target_lab"), note=note)
+
+    def prepare_batch(self):
+        """The grams of each paint in the recipe on screen, for a batch of a chosen weight."""
+        if self.result is None or not self.ingredients:
+            return
+        self._run_dialog(BatchDialog(self.ingredients, self))
 
     # ----- compare / accept ---------------------------------------------------------------------------------------------
     def compare(self):

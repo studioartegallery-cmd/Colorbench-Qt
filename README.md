@@ -10,7 +10,7 @@ no network access.
 
 | | |
 |---|---|
-| **Version** | 5.15 |
+| **Version** | 5.16 |
 | **Platform** | Linux. Developed and tested on Fedora with Python 3.14; other distributions should work but have not been tried |
 | **Toolkit** | Python 3, Qt 6 through PySide6 |
 | **Data** | One SQLite file plus folders of pictures, in `~/.local/share/colorbench` |
@@ -24,7 +24,7 @@ no network access.
 |---|---|
 | **Library** | Every color of every paint line you use, filterable by medium, brand and family, with hex, RGB, Lab, Munsell, pigment codes, opacity, lightfastness, tint strength, gloss and viscosity. Add your own colors, edit any of them, and keep a measured value next to the catalog value. Each brand is its own workspace. |
 | **Palette** | The working set of paints you actually own, per medium and brand: up to 500 each, or the limit you choose. |
-| **Mixer** | Mix up to five paints at chosen percentages using pigment-based (Mixbox) mixing, not RGB averaging. A *mud check* warns when a mix has lost its chroma and names the complementary pair that is probably responsible. Pin two results side by side with their L\*a\*b\* values. Save the result as a new color together with its recipe. |
+| **Mixer** | Mix up to five paints at chosen percentages using pigment-based (Mixbox) mixing, not RGB averaging. A *mud check* warns when a mix has lost its chroma and names the complementary pair that is probably responsible. Pin two results side by side with their L\*a\*b\* values. **Prepare batch** (also on Prediction and the Color Card) lists the grams of each paint for the weight you want. Save the result as a new color together with its recipe. |
 | **Prediction** | Give it a target color; it searches your paints for the recipe that lands closest and tells you how close (ΔE 2000). Lock paints in, rule paints out, add, swap or remove one, and search again, or take the recipe to the Mixer and tune it against the target. |
 | **Munsell** | Browse Munsell chips by hue, value and chroma, and have Prediction find the closest mix of your paints. Chips your screen cannot show are marked and drawn in the nearest color. |
 | **Web Colors** | Browse the named colors of web pages (CSS, with the four X11 differences) and find their mix. |
