@@ -75,7 +75,7 @@ activity; its **Manual** button opens [MANUAL.md](MANUAL.md) as a PDF.
 ## Requirements
 
 * Linux with a graphical session (X11 or Wayland)
-* Python 3.11 or newer. It is developed and tested on 3.14; older versions are accepted by the installer but untested
+* Python 3.12, 3.13 or 3.14. It is developed and tested on 3.14; the libraries are not yet available for 3.15
 * About 1.2 GB of disk for the Python environment (PySide6 is most of it), and a few MB for the library itself
 * No network connection is needed to run it. Installing the libraries needs one once.
 

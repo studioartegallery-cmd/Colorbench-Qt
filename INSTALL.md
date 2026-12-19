@@ -11,7 +11,7 @@ install anything outside the project folder except an optional menu entry and ic
 | | |
 |---|---|
 | Operating system | Linux with a graphical session (X11 or Wayland) |
-| Python | 3.11 or newer. Developed and tested on **3.14**; older versions are accepted but untested. |
+| Python | 3.12, 3.13 or **3.14** (developed and tested on 3.14). The libraries are not yet available for 3.15. |
 | Disk space | about 1.2 GB for the Python environment (PySide6 is most of it), plus a few MB for the library |
 | Network | needed **once**, to download the libraries. ColorBench itself never uses the network. |
 | `git` | only to download the source; you can also unpack a zip file |
@@ -57,7 +57,8 @@ packaging/linux/install.sh
 
 It does four things, and tells you as it goes:
 
-1. creates a Python environment in `.venv` inside the project folder (skipped if it already exists);
+1. creates a Python environment in `.venv` inside the project folder (kept if it already exists). It uses Python 3.14,
+   3.13 or 3.12 when one is installed, even if your default `python3` is newer;
 2. installs the libraries listed in `requirements.txt` into it;
 3. runs `./run-colorbench.sh --check`, which proves every library imports and shows where your library will live;
 4. adds **ColorBench** to your applications menu, with a *Stop ColorBench* right-click action.
@@ -78,7 +79,7 @@ the menu entry.
 ### 2.3 Install by hand (if you prefer)
 
 ```bash
-python3 -m venv .venv
+python3.14 -m venv .venv
 .venv/bin/python -m pip install --upgrade pip
 .venv/bin/python -m pip install -r requirements.txt
 ./run-colorbench.sh --check
@@ -249,8 +250,9 @@ the database is damaged, restore the newest file in `backups/` by copying it ove
 closed (or use Admin → *Restore selected backup* if the program opens).
 
 **pip fails while installing.**
-You need a network connection for this step. If a library has no build for your Python version, build the environment with
-an older interpreter: `PYTHON=/usr/bin/python3.14 packaging/linux/install.sh`.
+You need a network connection for this step. An error that mentions `gfortran`, or pip compiling a library for a long
+time, means there is no ready-made build for your Python version. Install Python 3.14 (on Fedora:
+`sudo dnf install python3.14`) and run `packaging/linux/install.sh` again: it rebuilds the unfinished environment.
 
 **The Admin page is in the sidebar and I don't want it.**
 Start with `COLORBENCH_DEBUG=0 ./run-colorbench.sh`. To make that permanent, edit the `Exec=` line of the menu entry to
